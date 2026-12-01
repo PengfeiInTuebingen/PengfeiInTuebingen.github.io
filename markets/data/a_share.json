@@ -1,10 +1,10 @@
 {
-  "checked_at": "2026-11-30T22:55:14Z",
+  "checked_at": "2026-12-01T11:35:52Z",
   "conclusions": [
     {
-      "body": "铜今日/市值 0.01%、5日/市值 0.09%，5日累计 +12.6 亿。工业金属若同向，才构成趋势级而非一日异动。",
+      "body": "铜当前记录值为 +12.6 亿（5日/市值 0.09%），但历史未完整返回，连续性保持 UNKNOWN。工业金属若同向，才构成趋势级而非一日异动。",
       "title": "资源流入连续性",
-      "tone": "positive"
+      "tone": "neutral"
     },
     {
       "body": "半导体记录值为 +224.5 亿，但5日历史未完整返回，撤退判断保持 UNKNOWN。资金流只修正结构可信度，不能替代个股价格与广度确认。",
@@ -17,11 +17,20 @@
       "tone": "neutral"
     }
   ],
-  "data_status": "LIVE",
+  "data_status": "PARTIAL",
   "data_type": "a_share_snapshot",
   "errors": [
+    "sector quotes: Eastmoney request failed: clist/get: Command '['curl', '--http1.1', '--fail', '--silent', '--show-error', '-L', '-A', 'M",
+    "铜: sector not found",
+    "工业金属: sector not found",
     "证券: sector not found",
+    "印制电路板: sector not found",
     "酿酒: sector not found",
+    "电力设备: sector not found",
+    "通信设备: sector not found",
+    "半导体材料: sector not found",
+    "半导体: sector not found",
+    "银行: sector not found",
     "有色金属/贵金属: sector not found"
   ],
   "evaluation_status": "PARTIAL",
@@ -34,53 +43,53 @@
     "风险政策与人工确认"
   ],
   "freshness": {
-    "cached_sector_count": 3,
-    "current_sector_count": 8,
-    "error_count": 3,
-    "history_live_count": 8
+    "cached_sector_count": 11,
+    "current_sector_count": 0,
+    "error_count": 12,
+    "history_live_count": 0
   },
   "index_flows": [
     {
-      "change_pct": 1.89,
+      "change_pct": -0.58,
       "code": "000001",
-      "main_net_flow_billion_cny": 260.28,
+      "main_net_flow_billion_cny": -232.49,
       "name": "上证指数",
-      "price": 3674.49,
+      "price": 3653.22,
       "secid": "1.000001",
-      "turnover_billion_cny": 10948.203
+      "turnover_billion_cny": 8872.963
     },
     {
-      "change_pct": 5.63,
+      "change_pct": -3.54,
       "code": "000688",
-      "main_net_flow_billion_cny": 34.435,
+      "main_net_flow_billion_cny": -45.525,
       "name": "科创50",
-      "price": 1422.0,
+      "price": 1371.68,
       "secid": "1.000688",
-      "turnover_billion_cny": 1674.055
+      "turnover_billion_cny": 1150.455
     },
     {
-      "change_pct": 3.14,
+      "change_pct": -1.37,
       "code": "399001",
-      "main_net_flow_billion_cny": 221.315,
+      "main_net_flow_billion_cny": -324.103,
       "name": "深证成指",
-      "price": 11153.74,
+      "price": 11001.46,
       "secid": "0.399001",
-      "turnover_billion_cny": 12289.241
+      "turnover_billion_cny": 10122.684
     },
     {
-      "change_pct": 4.02,
+      "change_pct": -2.88,
       "code": "399006",
-      "main_net_flow_billion_cny": 94.056,
+      "main_net_flow_billion_cny": -202.639,
       "name": "创业板指",
-      "price": 2542.18,
+      "price": 2469.09,
       "secid": "0.399006",
-      "turnover_billion_cny": 6556.271
+      "turnover_billion_cny": 5091.914
     }
   ],
   "market": {
-    "main_net_flow_billion_cny": 610.086,
-    "structure_label": "指数主力流向净流入，结构仍需结合行业连续性",
-    "turnover_trillion_cny": 2.324
+    "main_net_flow_billion_cny": -804.757,
+    "structure_label": "指数主力流向偏弱或部分缺失",
+    "turnover_trillion_cny": 1.9
   },
   "next_data_needed": [
     "A股个股日内 OHLCV",
@@ -100,10 +109,10 @@
   "sectors": [
     {
       "code": "BK1615",
-      "continuity": "CONTINUOUS_GREEN",
+      "continuity": "UNKNOWN",
       "five_day_billion_cny": 12.554,
       "five_day_to_cap_pct": 0.091,
-      "flow_data_status": "LIVE",
+      "flow_data_status": "CACHED",
       "history": [
         {
           "change_pct": -2.21,
@@ -136,7 +145,7 @@
           "main_net_flow_billion_cny": 0.687
         }
       ],
-      "label": "连续流入",
+      "label": "5日历史未完整返回，连续性不判定",
       "market_cap_trillion_cny": 1.377,
       "name": "铜",
       "today_billion_cny": 0.687,
@@ -144,10 +153,10 @@
     },
     {
       "code": "BK1287",
-      "continuity": "CONTINUOUS_GREEN",
+      "continuity": "UNKNOWN",
       "five_day_billion_cny": 13.111,
       "five_day_to_cap_pct": 0.06,
-      "flow_data_status": "LIVE",
+      "flow_data_status": "CACHED",
       "history": [
         {
           "change_pct": -1.95,
@@ -180,7 +189,7 @@
           "main_net_flow_billion_cny": 2.421
         }
       ],
-      "label": "连续流入",
+      "label": "5日历史未完整返回，连续性不判定",
       "market_cap_trillion_cny": 2.203,
       "name": "工业金属",
       "today_billion_cny": 2.421,
@@ -201,10 +210,10 @@
     },
     {
       "code": "BK1340",
-      "continuity": "CONTINUOUS_GREEN",
+      "continuity": "UNKNOWN",
       "five_day_billion_cny": 168.976,
       "five_day_to_cap_pct": 0.894,
-      "flow_data_status": "LIVE",
+      "flow_data_status": "CACHED",
       "history": [
         {
           "change_pct": -0.42,
@@ -237,7 +246,7 @@
           "main_net_flow_billion_cny": 9.615
         }
       ],
-      "label": "连续流入",
+      "label": "5日历史未完整返回，连续性不判定",
       "market_cap_trillion_cny": 1.891,
       "name": "印制电路板",
       "today_billion_cny": 9.615,
@@ -258,10 +267,10 @@
     },
     {
       "code": "BK1200",
-      "continuity": "ONE_DAY_SPIKE",
+      "continuity": "UNKNOWN",
       "five_day_billion_cny": -1.658,
       "five_day_to_cap_pct": -0.003,
-      "flow_data_status": "LIVE",
+      "flow_data_status": "CACHED",
       "history": [
         {
           "change_pct": -0.32,
@@ -294,7 +303,7 @@
           "main_net_flow_billion_cny": 22.576
         }
       ],
-      "label": "单日流入，5日未确认",
+      "label": "5日历史未完整返回，连续性不判定",
       "market_cap_trillion_cny": 5.86,
       "name": "电力设备",
       "today_billion_cny": 22.576,
@@ -302,10 +311,10 @@
     },
     {
       "code": "BK0448",
-      "continuity": "CONTINUOUS_GREEN",
+      "continuity": "UNKNOWN",
       "five_day_billion_cny": 199.584,
       "five_day_to_cap_pct": 0.695,
-      "flow_data_status": "LIVE",
+      "flow_data_status": "CACHED",
       "history": [
         {
           "change_pct": 0.76,
@@ -338,7 +347,7 @@
           "main_net_flow_billion_cny": 11.699
         }
       ],
-      "label": "连续流入",
+      "label": "5日历史未完整返回，连续性不判定",
       "market_cap_trillion_cny": 2.872,
       "name": "通信设备",
       "today_billion_cny": 11.699,
@@ -346,10 +355,10 @@
     },
     {
       "code": "BK1325",
-      "continuity": "CONTINUOUS_GREEN",
+      "continuity": "UNKNOWN",
       "five_day_billion_cny": 10.271,
       "five_day_to_cap_pct": 0.129,
-      "flow_data_status": "LIVE",
+      "flow_data_status": "CACHED",
       "history": [
         {
           "change_pct": 0.13,
@@ -382,7 +391,7 @@
           "main_net_flow_billion_cny": 13.941
         }
       ],
-      "label": "连续流入",
+      "label": "5日历史未完整返回，连续性不判定",
       "market_cap_trillion_cny": 0.798,
       "name": "半导体材料",
       "today_billion_cny": 13.941,
@@ -390,10 +399,10 @@
     },
     {
       "code": "BK1036",
-      "continuity": "CONTINUOUS_GREEN",
+      "continuity": "UNKNOWN",
       "five_day_billion_cny": 224.547,
       "five_day_to_cap_pct": 0.185,
-      "flow_data_status": "LIVE",
+      "flow_data_status": "CACHED",
       "history": [
         {
           "change_pct": 1.08,
@@ -426,7 +435,7 @@
           "main_net_flow_billion_cny": 127.466
         }
       ],
-      "label": "连续流入",
+      "label": "5日历史未完整返回，连续性不判定",
       "market_cap_trillion_cny": 12.13,
       "name": "半导体",
       "today_billion_cny": 127.466,
@@ -434,10 +443,10 @@
     },
     {
       "code": "BK1283",
-      "continuity": "RED",
+      "continuity": "UNKNOWN",
       "five_day_billion_cny": -39.572,
       "five_day_to_cap_pct": -0.022,
-      "flow_data_status": "LIVE",
+      "flow_data_status": "CACHED",
       "history": [
         {
           "change_pct": -0.31,
@@ -470,7 +479,7 @@
           "main_net_flow_billion_cny": -1.064
         }
       ],
-      "label": "连续流出",
+      "label": "5日历史未完整返回，连续性不判定",
       "market_cap_trillion_cny": 17.713,
       "name": "银行",
       "today_billion_cny": -1.064,
@@ -492,18 +501,18 @@
   ],
   "snapshot_date": "2026-12-01",
   "source": "东方财富公开行情与资金流接口",
-  "source_note": "自动抓取指数行情、成交额与行业资金流；板块当前行情 8/11，完整5日历史 8/11。主力净额为数据商依据成交方向推断的主动买卖差额，算法版本与大小单分档未公开。",
+  "source_note": "自动抓取指数行情、成交额与行业资金流；板块当前行情 0/11，完整5日历史 0/11。主力净额为数据商依据成交方向推断的主动买卖差额，算法版本与大小单分档未公开。",
   "source_url": "https://data.eastmoney.com/zjlx/",
   "timezone": "Asia/Shanghai",
   "update_interval_minutes": 15,
   "watchlist": [
     {
-      "actionability": "MANUAL_REVIEW",
+      "actionability": "NON_ACTIONABLE",
       "missing": "股票代码、复权口径、收盘价、个股成交额/RVOL、正式证伪位",
       "name": "太极实业",
       "reason": "所属半导体板块5日净额 +224.5 亿；接回资金绿灯不满足，不能仅凭价格反弹接回。",
       "sector": "半导体",
-      "status": "PROVISIONAL_GREEN",
+      "status": "UNKNOWN",
       "symbol": null
     },
     {
@@ -516,30 +525,30 @@
       "symbol": null
     },
     {
-      "actionability": "MANUAL_REVIEW",
+      "actionability": "NON_ACTIONABLE",
       "missing": "确切证券代码、个股确认/证伪位与目标仓位",
       "name": "紫金",
-      "reason": "所属工业金属板块状态为 PROVISIONAL_GREEN；板块支持不等于个股绿灯，仍需个股 OHLCV、广度和证伪位。",
+      "reason": "所属工业金属板块状态为 UNKNOWN；板块支持不等于个股绿灯，仍需个股 OHLCV、广度和证伪位。",
       "sector": "工业金属",
-      "status": "PROVISIONAL_GREEN",
+      "status": "UNKNOWN",
       "symbol": null
     },
     {
-      "actionability": "MANUAL_REVIEW",
+      "actionability": "NON_ACTIONABLE",
       "missing": "确切证券代码、个股确认/证伪位与目标仓位",
       "name": "兴业",
-      "reason": "所属工业金属板块状态为 PROVISIONAL_GREEN；板块支持不等于个股绿灯，仍需个股 OHLCV、广度和证伪位。",
+      "reason": "所属工业金属板块状态为 UNKNOWN；板块支持不等于个股绿灯，仍需个股 OHLCV、广度和证伪位。",
       "sector": "工业金属",
-      "status": "PROVISIONAL_GREEN",
+      "status": "UNKNOWN",
       "symbol": null
     },
     {
-      "actionability": "MANUAL_REVIEW",
+      "actionability": "NON_ACTIONABLE",
       "missing": "确切证券代码、个股确认/证伪位与目标仓位",
       "name": "中铝",
-      "reason": "所属工业金属板块状态为 PROVISIONAL_GREEN；板块支持不等于个股绿灯，仍需个股 OHLCV、广度和证伪位。",
+      "reason": "所属工业金属板块状态为 UNKNOWN；板块支持不等于个股绿灯，仍需个股 OHLCV、广度和证伪位。",
       "sector": "工业金属",
-      "status": "PROVISIONAL_GREEN",
+      "status": "UNKNOWN",
       "symbol": null
     }
   ]
