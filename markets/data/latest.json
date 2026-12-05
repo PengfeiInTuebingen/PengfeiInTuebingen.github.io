@@ -1,6 +1,6 @@
 {
   "a_share": {
-    "checked_at": "2026-12-05T13:51:09Z",
+    "checked_at": "2026-12-05T21:47:21Z",
     "conclusions": [
       {
         "body": "铜当前记录值为 -10.0 亿（5日/市值 -0.07%），但历史未完整返回，连续性保持 UNKNOWN。工业金属若同向，才构成趋势级而非一日异动。",
@@ -23,7 +23,11 @@
     "errors": [
       "证券: sector not found",
       "酿酒: sector not found",
-      "有色金属/贵金属: sector not found"
+      "有色金属/贵金属: sector not found",
+      "上证指数 flow: Eastmoney request failed: stock/fflow/daykline/get: Command '['curl', '--http1.1', '--fail', '--silent', '--show-error',",
+      "科创50 flow: Eastmoney request failed: stock/fflow/daykline/get: Command '['curl', '--http1.1', '--fail', '--silent', '--show-error',",
+      "深证成指 flow: Eastmoney request failed: stock/fflow/daykline/get: Command '['curl', '--http1.1', '--fail', '--silent', '--show-error',",
+      "创业板指 flow: Eastmoney request failed: stock/fflow/daykline/get: Command '['curl', '--http1.1', '--fail', '--silent', '--show-error',"
     ],
     "evaluation_status": "PARTIAL",
     "framework": [
@@ -37,14 +41,14 @@
     "freshness": {
       "cached_sector_count": 3,
       "current_sector_count": 8,
-      "error_count": 3,
+      "error_count": 7,
       "history_live_count": 8
     },
     "index_flows": [
       {
         "change_pct": -1.24,
         "code": "000001",
-        "main_net_flow_billion_cny": -266.335,
+        "main_net_flow_billion_cny": null,
         "name": "上证指数",
         "price": 3618.69,
         "secid": "1.000001",
@@ -53,7 +57,7 @@
       {
         "change_pct": -1.6,
         "code": "000688",
-        "main_net_flow_billion_cny": -20.719,
+        "main_net_flow_billion_cny": null,
         "name": "科创50",
         "price": 1361.08,
         "secid": "1.000688",
@@ -62,7 +66,7 @@
       {
         "change_pct": -3.03,
         "code": "399001",
-        "main_net_flow_billion_cny": -533.794,
+        "main_net_flow_billion_cny": null,
         "name": "深证成指",
         "price": 10701.06,
         "secid": "0.399001",
@@ -71,7 +75,7 @@
       {
         "change_pct": -4.48,
         "code": "399006",
-        "main_net_flow_billion_cny": -287.912,
+        "main_net_flow_billion_cny": null,
         "name": "创业板指",
         "price": 2354.09,
         "secid": "0.399006",
@@ -79,7 +83,7 @@
       }
     ],
     "market": {
-      "main_net_flow_billion_cny": -1108.76,
+      "main_net_flow_billion_cny": null,
       "structure_label": "指数主力流向偏弱或部分缺失",
       "turnover_trillion_cny": 2.023
     },
@@ -491,7 +495,7 @@
         "today_to_cap_pct": null
       }
     ],
-    "snapshot_date": "2026-12-05",
+    "snapshot_date": "2026-12-06",
     "source": "东方财富公开行情与资金流接口",
     "source_note": "自动抓取指数行情、成交额与行业资金流；板块当前行情 8/11，完整5日历史 8/11。主力净额为数据商依据成交方向推断的主动买卖差额，算法版本与大小单分档未公开。",
     "source_url": "https://data.eastmoney.com/zjlx/",
@@ -546,7 +550,7 @@
     ]
   },
   "calendar": {
-    "checked_at": "2026-12-05T13:51:09Z",
+    "checked_at": "2026-12-05T21:47:20Z",
     "coverage_note": "美联储、BEA、ECB 官方日程优先；公开周历补足 CPI、非农、日本与中国事件。",
     "events": [
       {
@@ -1273,7 +1277,7 @@
     "error": null,
     "gold_silver": {
       "n": 119,
-      "value": 0.9094
+      "value": 0.9085
     },
     "histories": {
       "brent": [
@@ -1755,7 +1759,7 @@
         ],
         [
           "2026-12-03",
-          93.78
+          93.67
         ]
       ],
       "dollar": [
@@ -2599,14 +2603,10 @@
         ],
         [
           "2026-12-03",
-          3751.4
+          3794.91
         ]
       ],
       "nominal": [
-        [
-          "2026-07-24",
-          4.69
-        ],
         [
           "2026-07-27",
           4.65
@@ -2962,13 +2962,13 @@
         [
           "2026-12-02",
           5.07
+        ],
+        [
+          "2026-12-03",
+          5.08
         ]
       ],
       "real": [
-        [
-          "2026-07-24",
-          2.43
-        ],
         [
           "2026-07-27",
           2.44
@@ -3324,6 +3324,10 @@
         [
           "2026-12-02",
           2.91
+        ],
+        [
+          "2026-12-03",
+          2.95
         ]
       ],
       "silver": [
@@ -3805,7 +3809,7 @@
         ],
         [
           "2026-12-03",
-          45.874
+          46.353
         ]
       ],
       "usdjpy": [
@@ -4911,7 +4915,7 @@
         ],
         [
           "2026-12-03",
-          83.68
+          83.75
         ]
       ]
     },
@@ -4919,7 +4923,7 @@
       "gold": {
         "brent": {
           "n": 119,
-          "value": -0.2644
+          "value": -0.2668
         },
         "dollar": {
           "n": 70,
@@ -4927,29 +4931,29 @@
         },
         "nominal": {
           "n": 71,
-          "value": 0.105
+          "value": 0.1004
         },
         "real": {
           "n": 71,
-          "value": 0.0591
+          "value": 0.0726
         },
         "usdjpy": {
           "n": 51,
-          "value": 0.1184
+          "value": 0.085
         },
         "vix": {
           "n": 72,
-          "value": 0.0427
+          "value": 0.0421
         },
         "wti": {
           "n": 119,
-          "value": -0.2459
+          "value": -0.2481
         }
       },
       "silver": {
         "brent": {
           "n": 119,
-          "value": -0.2525
+          "value": -0.2541
         },
         "dollar": {
           "n": 70,
@@ -4957,23 +4961,23 @@
         },
         "nominal": {
           "n": 71,
-          "value": 0.0794
+          "value": 0.0738
         },
         "real": {
           "n": 71,
-          "value": 0.037
+          "value": 0.0442
         },
         "usdjpy": {
           "n": 51,
-          "value": 0.1818
+          "value": 0.1659
         },
         "vix": {
           "n": 72,
-          "value": 0.0685
+          "value": 0.0682
         },
         "wti": {
           "n": 119,
-          "value": -0.2301
+          "value": -0.2316
         }
       }
     },
@@ -4990,7 +4994,7 @@
       "wti": "Gate CFD XTIUSD daily OHLC"
     },
     "status": "ok",
-    "updated_at": "2026-12-04T16:43:28Z",
+    "updated_at": "2026-12-05T21:48:51Z",
     "window": "rolling-common-daily-changes"
   },
   "daily_conclusion": {
@@ -5272,7 +5276,7 @@
   },
   "flow_positioning": {
     "cme_inventory": {
-      "checked_at": "2026-12-05T13:50:57Z",
+      "checked_at": "2026-12-05T21:47:11Z",
       "definition_note": "Registered = 已签发仓单、可交割库存；Eligible = 符合规格但未签发仓单；Pledged = 已质押库存。",
       "fallback_note": "CME 当前自动报表下载受站点反爬策略限制；页面保留最近一次官方快照，并在下一个 6 小时周期重试。",
       "metals": {
@@ -6203,9 +6207,9 @@
       "source_url": "https://www.cmegroup.com/solutions/clearing/operations-and-deliveries/nymex-delivery-notices.html"
     },
     "scope_note": "价格、K线与成交量统一由 TradingView 图表展示；CFTC 持仓与 CME 库存作为官方背景数据，不再生成独立的加密货币持仓量、成交量或资金费率指标。",
-    "updated_at": "2026-12-05T13:50:57Z"
+    "updated_at": "2026-12-05T21:47:11Z"
   },
-  "generated_at": "2026-12-05T13:50:57Z",
+  "generated_at": "2026-12-05T21:47:11Z",
   "layers": {
     "L1": {
       "automated": true,
@@ -6259,13 +6263,13 @@
     }
   },
   "pipeline": {
-    "a_share_checked_at": "2026-12-05T13:51:09Z",
+    "a_share_checked_at": "2026-12-05T21:47:21Z",
     "ai_tokens_used": 0,
     "cached_count": 1,
-    "calendar_checked_at": "2026-12-05T13:50:57Z",
+    "calendar_checked_at": "2026-12-05T21:47:11Z",
     "cftc_checked_at": "2026-12-05T13:50:57Z",
-    "cross_asset_checked_at": "2026-12-04T16:42:37Z",
-    "error_count": 3,
+    "cross_asset_checked_at": "2026-12-05T21:47:11Z",
+    "error_count": 7,
     "errors": [
       {
         "error": "证券: sector not found",
@@ -6281,13 +6285,33 @@
         "error": "有色金属/贵金属: sector not found",
         "series": "sector/index",
         "source": "Eastmoney A-share"
+      },
+      {
+        "error": "上证指数 flow: Eastmoney request failed: stock/fflow/daykline/get: Command '['curl', '--http1.1', '--fail', '--silent', '--show-error',",
+        "series": "sector/index",
+        "source": "Eastmoney A-share"
+      },
+      {
+        "error": "科创50 flow: Eastmoney request failed: stock/fflow/daykline/get: Command '['curl', '--http1.1', '--fail', '--silent', '--show-error',",
+        "series": "sector/index",
+        "source": "Eastmoney A-share"
+      },
+      {
+        "error": "深证成指 flow: Eastmoney request failed: stock/fflow/daykline/get: Command '['curl', '--http1.1', '--fail', '--silent', '--show-error',",
+        "series": "sector/index",
+        "source": "Eastmoney A-share"
+      },
+      {
+        "error": "创业板指 flow: Eastmoney request failed: stock/fflow/daykline/get: Command '['curl', '--http1.1', '--fail', '--silent', '--show-error',",
+        "series": "sector/index",
+        "source": "Eastmoney A-share"
       }
     ],
     "fallback_count": 0,
-    "inventory_checked_at": "2026-12-05T13:50:57Z",
-    "macro_checked_at": "2026-12-05T13:50:57Z",
+    "inventory_checked_at": "2026-12-05T21:47:11Z",
+    "macro_checked_at": "2026-12-05T21:47:11Z",
     "mode": "15-minute-zero-token",
-    "next_scheduled_at": "2026-12-05T14:00:00Z",
+    "next_scheduled_at": "2026-12-05T22:00:00Z",
     "run_interval_minutes": 15,
     "source_count": 37,
     "statuses": [
@@ -6444,10 +6468,10 @@
       {
         "date": "2026-12-01",
         "source": "CFTC",
-        "status": "ok"
+        "status": "cached"
       },
       {
-        "date": "2026-12-05T13:51:09Z",
+        "date": "2026-12-05T21:47:20Z",
         "source": "Economic calendar",
         "status": "ok"
       },
@@ -6462,7 +6486,7 @@
         "status": "ok"
       },
       {
-        "date": "2026-12-05T13:51:09Z",
+        "date": "2026-12-05T21:47:21Z",
         "source": "A股指数/板块资金流",
         "status": "ok"
       },
@@ -6474,7 +6498,7 @@
       {
         "date": "2026-12-04",
         "source": "Cross-asset correlation",
-        "status": "cached"
+        "status": "ok"
       }
     ],
     "success_count": 37,
@@ -18592,5 +18616,5 @@
       "value": 23489.1
     }
   },
-  "snapshot_id": "07d8492c3e30bff2"
+  "snapshot_id": "d4176f908e209d20"
 }
