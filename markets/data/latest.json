@@ -1,9 +1,9 @@
 {
   "a_share": {
-    "checked_at": "2026-12-16T19:59:54Z",
+    "checked_at": "2026-12-17T01:20:33Z",
     "conclusions": [
       {
-        "body": "铜当前记录值为 -10.3 亿（5日/市值 -0.08%），但历史未完整返回，连续性保持 UNKNOWN。工业金属若同向，才构成趋势级而非一日异动。",
+        "body": "铜当前记录值为 -12.0 亿（5日/市值 -0.17%），但历史未完整返回，连续性保持 UNKNOWN。工业金属若同向，才构成趋势级而非一日异动。",
         "title": "资源流入连续性",
         "tone": "neutral"
       },
@@ -21,8 +21,10 @@
     "data_status": "PARTIAL",
     "data_type": "a_share_snapshot",
     "errors": [
-      "sector quotes: Eastmoney request failed: clist/get: Command '['curl', '--http1.1', '--fail', '--silent', '--show-error', '-L', '-A', 'M",
-      "铜: sector not found",
+      "sector page 2: Eastmoney request failed: clist/get: Command '['curl', '--http1.1', '--fail', '--silent', '--show-error', '-L', '-A', 'M",
+      "sector page 3: Eastmoney request failed: clist/get: Command '['curl', '--http1.1', '--fail', '--silent', '--show-error', '-L', '-A', 'M",
+      "sector page 4: Eastmoney request failed: clist/get: Command '['curl', '--http1.1', '--fail', '--silent', '--show-error', '-L', '-A', 'M",
+      "sector page 5: Eastmoney request failed: clist/get: Command '['curl', '--http1.1', '--fail', '--silent', '--show-error', '-L', '-A', 'M",
       "工业金属: sector not found",
       "证券: sector not found",
       "印制电路板: sector not found",
@@ -33,7 +35,8 @@
       "半导体: sector not found",
       "银行: sector not found",
       "有色金属/贵金属: sector not found",
-      "index quotes: Eastmoney request failed: ulist.np/get: Command '['curl', '--http1.1', '--fail', '--silent', '--show-error', '-L', '-A',"
+      "深证成指 flow: Eastmoney request failed: stock/fflow/daykline/get: Command '['curl', '--http1.1', '--fail', '--silent', '--show-error',",
+      "创业板指 flow: Eastmoney request failed: stock/fflow/daykline/get: Command '['curl', '--http1.1', '--fail', '--silent', '--show-error',"
     ],
     "evaluation_status": "PARTIAL",
     "framework": [
@@ -45,20 +48,20 @@
       "风险政策与人工确认"
     ],
     "freshness": {
-      "cached_sector_count": 11,
-      "current_sector_count": 0,
-      "error_count": 13,
-      "history_live_count": 0
+      "cached_sector_count": 10,
+      "current_sector_count": 1,
+      "error_count": 16,
+      "history_live_count": 1
     },
     "index_flows": [
       {
-        "change_pct": -0.15,
+        "change_pct": 0.0,
         "code": "000001",
         "main_net_flow_billion_cny": -69.895,
         "name": "上证指数",
-        "price": 3622.14,
+        "price": 3622.11,
         "secid": "1.000001",
-        "turnover_billion_cny": 6620.283
+        "turnover_billion_cny": 0.0
       },
       {
         "change_pct": 0.0,
@@ -67,29 +70,29 @@
         "name": "科创50",
         "price": 1343.79,
         "secid": "1.000688",
-        "turnover_billion_cny": 969.572
+        "turnover_billion_cny": 0.0
       },
       {
-        "change_pct": 0.32,
+        "change_pct": 0.0,
         "code": "399001",
-        "main_net_flow_billion_cny": 23.422,
+        "main_net_flow_billion_cny": null,
         "name": "深证成指",
         "price": 10806.19,
         "secid": "0.399001",
-        "turnover_billion_cny": 7397.114
+        "turnover_billion_cny": 0.0
       },
       {
-        "change_pct": 1.29,
+        "change_pct": 0.0,
         "code": "399006",
-        "main_net_flow_billion_cny": 43.876,
+        "main_net_flow_billion_cny": null,
         "name": "创业板指",
         "price": 2359.21,
         "secid": "0.399006",
-        "turnover_billion_cny": 3464.203
+        "turnover_billion_cny": 0.0
       }
     ],
     "market": {
-      "main_net_flow_billion_cny": -11.554,
+      "main_net_flow_billion_cny": null,
       "structure_label": "指数主力流向偏弱或部分缺失",
       "turnover_trillion_cny": 1.402
     },
@@ -111,17 +114,11 @@
     "sectors": [
       {
         "code": "BK1615",
-        "continuity": "UNKNOWN",
-        "five_day_billion_cny": -10.276,
-        "five_day_to_cap_pct": -0.076,
-        "flow_data_status": "CACHED",
+        "continuity": "RED",
+        "five_day_billion_cny": -11.973,
+        "five_day_to_cap_pct": -0.17,
+        "flow_data_status": "LIVE",
         "history": [
-          {
-            "change_pct": -1.06,
-            "close": 2760.63,
-            "date": "2026-12-09",
-            "main_net_flow_billion_cny": -0.784
-          },
           {
             "change_pct": 1.48,
             "close": 2801.6,
@@ -145,13 +142,19 @@
             "close": 2786.06,
             "date": "2026-12-15",
             "main_net_flow_billion_cny": -5.262
+          },
+          {
+            "change_pct": -0.42,
+            "close": 2774.3,
+            "date": "2026-12-16",
+            "main_net_flow_billion_cny": -2.481
           }
         ],
-        "label": "5日历史未完整返回，连续性不判定",
-        "market_cap_trillion_cny": 1.361,
+        "label": "连续流出",
+        "market_cap_trillion_cny": 0.706,
         "name": "铜",
-        "today_billion_cny": -5.262,
-        "today_to_cap_pct": -0.039
+        "today_billion_cny": -2.481,
+        "today_to_cap_pct": -0.035
       },
       {
         "code": "BK1287",
@@ -503,7 +506,7 @@
     ],
     "snapshot_date": "2026-12-17",
     "source": "东方财富公开行情与资金流接口",
-    "source_note": "自动抓取指数行情、成交额与行业资金流；板块当前行情 0/11，完整5日历史 0/11。主力净额为数据商依据成交方向推断的主动买卖差额，算法版本与大小单分档未公开。",
+    "source_note": "自动抓取指数行情、成交额与行业资金流；板块当前行情 1/11，完整5日历史 1/11。主力净额为数据商依据成交方向推断的主动买卖差额，算法版本与大小单分档未公开。",
     "source_url": "https://data.eastmoney.com/zjlx/",
     "timezone": "Asia/Shanghai",
     "update_interval_minutes": 15,
@@ -556,7 +559,7 @@
     ]
   },
   "calendar": {
-    "checked_at": "2026-12-16T19:59:53Z",
+    "checked_at": "2026-12-17T01:20:33Z",
     "coverage_note": "美联储、BEA、ECB 官方日程优先；公开周历补足 CPI、非农、日本与中国事件。",
     "events": [
       {
@@ -5109,15 +5112,15 @@
   },
   "daily_conclusion": {
     "ai_tokens_used": 0,
-    "as_of": "2026-12-16T19:45:00Z",
+    "as_of": "2026-12-17T01:15:00Z",
     "assets": {
       "gold": {
         "drivers": [
           {
-            "direction": "压制",
-            "fact": "黄金 UTC 日内 -1.09%",
+            "direction": "中性",
+            "fact": "黄金 UTC 日内 -0.08%",
             "name": "黄金日内动量",
-            "raw": -1.0,
+            "raw": 0.0,
             "weight": 0.23
           },
           {
@@ -5156,16 +5159,16 @@
             "weight": 0.08
           }
         ],
-        "interpretation": "当前规则得分 +12，对黄金温和支持。只有价格与跨资产信号继续同向，才视为确认；出现反向组合时应降低结论强度。",
+        "interpretation": "当前规则得分 +35，对黄金明显支持。只有价格与跨资产信号继续同向，才视为确认；出现反向组合时应降低结论强度。",
         "label": "黄金",
-        "score": 12,
-        "stance": "温和支持"
+        "score": 35,
+        "stance": "明显支持"
       },
       "silver": {
         "drivers": [
           {
             "direction": "压制",
-            "fact": "白银 UTC 日内 -0.30%",
+            "fact": "白银 UTC 日内 -0.28%",
             "name": "白银日内动量",
             "raw": -1.0,
             "weight": 0.23
@@ -5255,13 +5258,13 @@
         "stance": "温和支持"
       }
     },
-    "date": "2026-12-16",
-    "headline": "黄金温和支持；白银温和压制；日元温和支持。",
+    "date": "2026-12-17",
+    "headline": "黄金明显支持；白银温和压制；日元温和支持。",
     "method": "transparent-rules-v1",
     "method_note": "仅使用已标注时点的价格、FRED/ECB 宏观数据、Brent/WTI 与 CFTC 持仓；CME 库存作为官方背景展示，价格/K线/成交量图由 TradingView 负责；自动规则只使用标注日期的可审计数值源，不把嵌入图当作未经授权的数值接口；缺失因子不参与加权，不用 AI 补写。",
     "next_event_text": "下一事件：12-17 12:15 欧元区 · EU Economic Summit",
     "risk_note": "若实际利率、美元与价格动量发生同步反转，当前结论应立即降级；事件公布前后需防范跳空和点差扩大。",
-    "summary": "黄金温和支持；白银温和压制；日元温和支持。下一事件：12-17 12:15 欧元区 · EU Economic Summit。这是指标规则的条件判断，不是收益保证或自动交易指令。"
+    "summary": "黄金明显支持；白银温和压制；日元温和支持。下一事件：12-17 12:15 欧元区 · EU Economic Summit。这是指标规则的条件判断，不是收益保证或自动交易指令。"
   },
   "derived": {
     "BRENT_DAILY": {
@@ -5286,11 +5289,11 @@
       "value": 3.7325
     },
     "GOLD_SILVER_RATIO": {
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "label": "金银比",
       "source": "Gold-API",
       "unit": "倍",
-      "value": 86.3499
+      "value": 86.3173
     },
     "M2_YOY": {
       "date": "2026-11-02",
@@ -5349,32 +5352,32 @@
       "value": 3.2089
     },
     "XAG_15M": {
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "label": "白银较上次快照",
       "source": "Gold-API",
       "unit": "%",
-      "value": 0.2849
+      "value": 0.3954
     },
     "XAG_SESSION": {
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "label": "白银 UTC 日内变动",
       "source": "Gold-API",
       "unit": "%",
-      "value": -0.3045
+      "value": -0.2775
     },
     "XAU_15M": {
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "label": "黄金较上次快照",
       "source": "Gold-API",
       "unit": "%",
-      "value": -0.5864
+      "value": 0.3576
     },
     "XAU_SESSION": {
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "label": "黄金 UTC 日内变动",
       "source": "Gold-API",
       "unit": "%",
-      "value": -1.0889
+      "value": -0.0792
     },
     "YIELD_10Y2Y": {
       "date": "2026-12-14",
@@ -6401,9 +6404,9 @@
       "source_url": "https://www.cmegroup.com/solutions/clearing/operations-and-deliveries/nymex-delivery-notices.html"
     },
     "scope_note": "价格、K线与成交量统一由 TradingView 图表展示；CFTC 持仓与 CME 库存作为官方背景数据，不再生成独立的加密货币持仓量、成交量或资金费率指标。",
-    "updated_at": "2026-12-16T19:55:53Z"
+    "updated_at": "2026-12-17T01:20:30Z"
   },
-  "generated_at": "2026-12-16T19:55:53Z",
+  "generated_at": "2026-12-17T01:20:30Z",
   "layers": {
     "L1": {
       "automated": true,
@@ -6457,21 +6460,31 @@
     }
   },
   "pipeline": {
-    "a_share_checked_at": "2026-12-16T19:59:54Z",
+    "a_share_checked_at": "2026-12-17T01:20:33Z",
     "ai_tokens_used": 0,
-    "cached_count": 1,
-    "calendar_checked_at": "2026-12-16T19:55:53Z",
+    "cached_count": 30,
+    "calendar_checked_at": "2026-12-17T01:20:30Z",
     "cftc_checked_at": "2026-12-16T19:55:53Z",
     "cross_asset_checked_at": "2026-12-16T10:06:41Z",
-    "error_count": 13,
+    "error_count": 16,
     "errors": [
       {
-        "error": "sector quotes: Eastmoney request failed: clist/get: Command '['curl', '--http1.1', '--fail', '--silent', '--show-error', '-L', '-A', 'M",
+        "error": "sector page 2: Eastmoney request failed: clist/get: Command '['curl', '--http1.1', '--fail', '--silent', '--show-error', '-L', '-A', 'M",
         "series": "sector/index",
         "source": "Eastmoney A-share"
       },
       {
-        "error": "铜: sector not found",
+        "error": "sector page 3: Eastmoney request failed: clist/get: Command '['curl', '--http1.1', '--fail', '--silent', '--show-error', '-L', '-A', 'M",
+        "series": "sector/index",
+        "source": "Eastmoney A-share"
+      },
+      {
+        "error": "sector page 4: Eastmoney request failed: clist/get: Command '['curl', '--http1.1', '--fail', '--silent', '--show-error', '-L', '-A', 'M",
+        "series": "sector/index",
+        "source": "Eastmoney A-share"
+      },
+      {
+        "error": "sector page 5: Eastmoney request failed: clist/get: Command '['curl', '--http1.1', '--fail', '--silent', '--show-error', '-L', '-A', 'M",
         "series": "sector/index",
         "source": "Eastmoney A-share"
       },
@@ -6526,7 +6539,12 @@
         "source": "Eastmoney A-share"
       },
       {
-        "error": "index quotes: Eastmoney request failed: ulist.np/get: Command '['curl', '--http1.1', '--fail', '--silent', '--show-error', '-L', '-A',",
+        "error": "深证成指 flow: Eastmoney request failed: stock/fflow/daykline/get: Command '['curl', '--http1.1', '--fail', '--silent', '--show-error',",
+        "series": "sector/index",
+        "source": "Eastmoney A-share"
+      },
+      {
+        "error": "创业板指 flow: Eastmoney request failed: stock/fflow/daykline/get: Command '['curl', '--http1.1', '--fail', '--silent', '--show-error',",
         "series": "sector/index",
         "source": "Eastmoney A-share"
       }
@@ -6535,187 +6553,177 @@
     "inventory_checked_at": "2026-12-16T19:55:53Z",
     "macro_checked_at": "2026-12-16T19:55:53Z",
     "mode": "15-minute-zero-token",
-    "next_scheduled_at": "2026-12-16T20:00:00Z",
+    "next_scheduled_at": "2026-12-17T01:30:00Z",
     "run_interval_minutes": 15,
-    "source_count": 37,
+    "source_count": 35,
     "statuses": [
       {
         "date": "2026-12-09",
         "source": "FRED WALCL",
-        "status": "ok"
+        "status": "cached"
       },
       {
         "date": "2026-12-16",
         "source": "FRED RRPONTSYD",
-        "status": "ok"
+        "status": "cached"
       },
       {
         "date": "2026-12-09",
         "source": "FRED WDTGAL",
-        "status": "ok"
+        "status": "cached"
       },
       {
         "date": "2026-10-01",
         "source": "FRED TOTRESNS",
-        "status": "ok"
+        "status": "cached"
       },
       {
         "date": "2026-11-02",
         "source": "FRED WM2NS",
-        "status": "ok"
+        "status": "cached"
       },
       {
         "date": "2026-12-14",
         "source": "FRED DGS2",
-        "status": "ok"
+        "status": "cached"
       },
       {
         "date": "2026-12-14",
         "source": "FRED DGS10",
-        "status": "ok"
+        "status": "cached"
       },
       {
         "date": "2026-12-14",
         "source": "FRED DGS30",
-        "status": "ok"
+        "status": "cached"
       },
       {
         "date": "2026-12-14",
         "source": "FRED DFII10",
-        "status": "ok"
+        "status": "cached"
       },
       {
         "date": "2026-12-15",
         "source": "FRED T10YIE",
-        "status": "ok"
+        "status": "cached"
       },
       {
         "date": "2026-12-14",
         "source": "FRED DFF",
-        "status": "ok"
+        "status": "cached"
       },
       {
         "date": "2026-12-15",
         "source": "FRED VIXCLS",
-        "status": "ok"
+        "status": "cached"
       },
       {
         "date": "2026-12-15",
         "source": "FRED BAMLH0A0HYM2",
-        "status": "ok"
+        "status": "cached"
       },
       {
         "date": "2026-12-15",
         "source": "FRED SP500",
-        "status": "ok"
+        "status": "cached"
       },
       {
         "date": "2026-12-15",
         "source": "FRED NASDAQCOM",
-        "status": "ok"
+        "status": "cached"
       },
       {
         "date": "2026-12-11",
         "source": "FRED DTWEXBGS",
-        "status": "ok"
+        "status": "cached"
       },
       {
-        "date": "2026-12-08",
+        "date": "2026-12-15",
         "source": "FRED DCOILBRENTEU",
-        "status": "ok"
+        "status": "cached"
       },
       {
-        "date": "2026-12-08",
+        "date": "2026-12-15",
         "source": "FRED DCOILWTICO",
-        "status": "ok"
+        "status": "cached"
       },
       {
         "date": "2026-07-01",
         "source": "FRED A191RL1Q225SBEA",
-        "status": "ok"
+        "status": "cached"
       },
       {
         "date": "2026-11-01",
         "source": "FRED PAYEMS",
-        "status": "ok"
+        "status": "cached"
       },
       {
         "date": "2026-11-01",
         "source": "FRED UNRATE",
-        "status": "ok"
+        "status": "cached"
       },
       {
         "date": "2026-10-01",
         "source": "FRED JTSJOL",
-        "status": "ok"
+        "status": "cached"
       },
       {
         "date": "2026-11-01",
         "source": "FRED CPIAUCSL",
-        "status": "ok"
+        "status": "cached"
       },
       {
         "date": "2026-10-01",
         "source": "FRED PCEPI",
-        "status": "ok"
+        "status": "cached"
       },
       {
         "date": "2026-10-01",
         "source": "FRED PCEPILFE",
-        "status": "ok"
-      },
-      {
-        "date": "2026-12-15",
-        "source": "Gate CFD XBRUSD",
-        "status": "ok"
-      },
-      {
-        "date": "2026-12-15",
-        "source": "Gate CFD XTIUSD",
-        "status": "ok"
+        "status": "cached"
       },
       {
         "date": "2026-12-16",
         "source": "ECB FX",
-        "status": "ok"
+        "status": "cached"
       },
       {
-        "date": "2026-12-16T19:45:00Z",
+        "date": "2026-12-17T01:15:00Z",
         "source": "XAU/USD spot",
         "status": "ok"
       },
       {
-        "date": "2026-12-16T19:45:00Z",
+        "date": "2026-12-17T01:15:00Z",
         "source": "XAG/USD spot",
         "status": "ok"
       },
       {
         "date": "2026-12-08",
         "source": "CFTC",
-        "status": "ok"
+        "status": "cached"
       },
       {
-        "date": "2026-12-16T19:59:53Z",
+        "date": "2026-12-17T01:20:33Z",
         "source": "Economic calendar",
         "status": "ok"
       },
       {
         "date": "2026-12-15",
         "source": "CME gold warehouse",
-        "status": "ok"
+        "status": "cached"
       },
       {
         "date": "2026-12-15",
         "source": "CME silver warehouse",
-        "status": "ok"
+        "status": "cached"
       },
       {
-        "date": "2026-12-16T19:59:54Z",
+        "date": "2026-12-17T01:20:33Z",
         "source": "A股指数/板块资金流",
         "status": "fallback"
       },
       {
-        "date": "2026-12-15",
+        "date": "2026-12-16",
         "source": "XAU/USD close morphology",
         "status": "ok"
       },
@@ -6725,39 +6733,39 @@
         "status": "cached"
       }
     ],
-    "success_count": 37,
-    "updated_count": 35
+    "success_count": 35,
+    "updated_count": 4
   },
   "post_close_analysis": {
-    "as_of": "2026-12-15",
+    "as_of": "2026-12-16",
     "basis": "优先 Gate XAUUSD CFD 日线；接口不可用时使用公开 XAU/USD 或 COMEX GC=F 日线代理；成交量由源端提供时才展示",
     "daily_bar": {
-      "close": 3646.45,
-      "date": "2026-12-15",
-      "high": 3707.01,
-      "low": 3613.64,
-      "open": 3706.46,
+      "close": 3660.4,
+      "date": "2026-12-16",
+      "high": 3677.43,
+      "low": 3653.03,
+      "open": 3659.46,
       "volume": null
     },
     "data_quality": "使用公开 XAU/USD 日线；若源端尚未发布新完整收盘日线，则保留最近已验证日线。",
     "levels": {
       "deep_support": 4200,
-      "midpoint": 3660.32,
+      "midpoint": 3665.23,
       "prior_high": 4697,
-      "resistance_1": 3706.46,
-      "resistance_2": 3707.01,
-      "support_1": 3613.64,
-      "support_2": 3669.43
+      "resistance_1": 3659.46,
+      "resistance_2": 3677.43,
+      "support_1": 3653.03,
+      "support_2": 3671.78
     },
     "metrics": {
-      "body": 60.01,
-      "body_pct": 64.3,
-      "close_location_pct": 35.1,
-      "lower_wick": 32.81,
-      "previous_close": 3703.53,
-      "range": 93.37,
-      "sma20": 3669.43,
-      "upper_wick": 0.55
+      "body": 0.94,
+      "body_pct": 3.9,
+      "close_location_pct": 30.2,
+      "lower_wick": 6.43,
+      "previous_close": 3658.16,
+      "range": 24.4,
+      "sma20": 3671.78,
+      "upper_wick": 17.03
     },
     "oil": {
       "as_of": "2026-12-15",
@@ -6769,9 +6777,9 @@
       "wti_change": 3.2089
     },
     "pattern": {
-      "bias": "短线偏弱",
+      "bias": "方向待确认",
       "confirmation": "连续日收盘跌破支撑，或反弹重新站回开盘区后再定方向",
-      "label": "中长阴线"
+      "label": "小实体 / 混合 K 线"
     },
     "scenarios": [
       {
@@ -6802,9 +6810,9 @@
     "silver": {
       "label": "白银 XAG/USD",
       "note": "白银既受贵金属联动支持，也对实际利率和工业周期更敏感；跌破自身支撑时不与黄金强行合并。",
-      "session_change": -0.3045,
+      "session_change": -0.2775,
       "stance": "高波动，等待跟随确认",
-      "value": 42.234
+      "value": 42.401
     },
     "source": "Gate CFD XAUUSD daily OHLC",
     "source_url": [
@@ -12895,80 +12903,8 @@
     },
     "SPOT_XAGUSD": {
       "category": "贵金属",
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "history": [
-        [
-          "2026-12-09T20:00:00Z",
-          45.835
-        ],
-        [
-          "2026-12-09T20:15:00Z",
-          45.513
-        ],
-        [
-          "2026-12-09T20:30:00Z",
-          46.704
-        ],
-        [
-          "2026-12-09T20:45:00Z",
-          47.126
-        ],
-        [
-          "2026-12-09T21:00:00Z",
-          47.074
-        ],
-        [
-          "2026-12-09T21:15:00Z",
-          46.953
-        ],
-        [
-          "2026-12-09T21:30:00Z",
-          47.171
-        ],
-        [
-          "2026-12-09T21:45:00Z",
-          46.987
-        ],
-        [
-          "2026-12-09T23:00:00Z",
-          46.65
-        ],
-        [
-          "2026-12-09T23:15:00Z",
-          46.864
-        ],
-        [
-          "2026-12-09T23:30:00Z",
-          47.0
-        ],
-        [
-          "2026-12-09T23:45:00Z",
-          46.784
-        ],
-        [
-          "2026-12-10T00:00:00Z",
-          46.79
-        ],
-        [
-          "2026-12-10T00:15:00Z",
-          46.755
-        ],
-        [
-          "2026-12-10T00:30:00Z",
-          46.641
-        ],
-        [
-          "2026-12-10T00:45:00Z",
-          46.62
-        ],
-        [
-          "2026-12-10T01:00:00Z",
-          45.7
-        ],
-        [
-          "2026-12-10T01:15:00Z",
-          45.405
-        ],
         [
           "2026-12-10T01:30:00Z",
           44.9
@@ -14735,100 +14671,100 @@
         ],
         [
           "2026-12-16T19:45:00Z",
-          42.234
+          42.233
+        ],
+        [
+          "2026-12-16T20:00:00Z",
+          42.148
+        ],
+        [
+          "2026-12-16T20:15:00Z",
+          42.289
+        ],
+        [
+          "2026-12-16T20:30:00Z",
+          42.279
+        ],
+        [
+          "2026-12-16T20:45:00Z",
+          42.369
+        ],
+        [
+          "2026-12-16T21:00:00Z",
+          42.268
+        ],
+        [
+          "2026-12-16T21:15:00Z",
+          42.434
+        ],
+        [
+          "2026-12-16T21:30:00Z",
+          42.419
+        ],
+        [
+          "2026-12-16T21:45:00Z",
+          42.382
+        ],
+        [
+          "2026-12-16T23:00:00Z",
+          42.629
+        ],
+        [
+          "2026-12-16T23:15:00Z",
+          42.688
+        ],
+        [
+          "2026-12-16T23:30:00Z",
+          42.593
+        ],
+        [
+          "2026-12-16T23:45:00Z",
+          42.534
+        ],
+        [
+          "2026-12-17T00:00:00Z",
+          42.519
+        ],
+        [
+          "2026-12-17T00:15:00Z",
+          42.467
+        ],
+        [
+          "2026-12-17T00:30:00Z",
+          42.513
+        ],
+        [
+          "2026-12-17T00:45:00Z",
+          42.434
+        ],
+        [
+          "2026-12-17T01:00:00Z",
+          42.739
+        ],
+        [
+          "2026-12-17T01:15:00Z",
+          42.401
         ]
       ],
       "id": "SPOT_XAGUSD",
       "instrument": "XAG/USD spot",
       "label": "白银现货 XAG/USD",
-      "observed_at": "2026-12-16T19:45:00Z",
-      "previous": 42.114,
-      "previous_date": "2026-12-16T19:30:00Z",
+      "observed_at": "2026-12-17T01:15:00Z",
+      "previous": 42.234,
+      "previous_date": "2026-12-17T01:00:00Z",
       "quote_basis": "Gate TradFi CFD 15分钟参考价（非可成交现货报价）",
       "source": "Gate CFD public API",
       "source_url": "https://api.gateio.ws/api/v4/tradfi/symbols/XAGUSD/klines?kline_type=15m&limit=97",
       "stale": false,
       "tradable": false,
       "unit": "USD/金衡盎司",
-      "value": 42.234,
+      "value": 42.401,
       "venue": "Gate TradFi CFD"
     },
     "SPOT_XAUUSD": {
       "category": "贵金属",
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "history": [
-        [
-          "2026-12-09T20:00:00Z",
-          3776.94
-        ],
-        [
-          "2026-12-09T20:15:00Z",
-          3769.67
-        ],
-        [
-          "2026-12-09T20:30:00Z",
-          3825.98
-        ],
-        [
-          "2026-12-09T20:45:00Z",
-          3850.2
-        ],
-        [
-          "2026-12-09T21:00:00Z",
-          3836.9
-        ],
-        [
-          "2026-12-09T21:15:00Z",
-          3834.08
-        ],
-        [
-          "2026-12-09T21:30:00Z",
-          3843.23
-        ],
-        [
-          "2026-12-09T21:45:00Z",
-          3832.74
-        ],
-        [
-          "2026-12-09T23:00:00Z",
-          3817.49
-        ],
-        [
-          "2026-12-09T23:15:00Z",
-          3826.59
-        ],
-        [
-          "2026-12-09T23:30:00Z",
-          3836.78
-        ],
-        [
-          "2026-12-09T23:45:00Z",
-          3823.32
-        ],
-        [
-          "2026-12-10T00:00:00Z",
-          3817.48
-        ],
-        [
-          "2026-12-10T00:15:00Z",
-          3816.97
-        ],
-        [
-          "2026-12-10T00:30:00Z",
-          3816.5
-        ],
-        [
-          "2026-12-10T00:45:00Z",
-          3815.85
-        ],
-        [
-          "2026-12-10T01:00:00Z",
-          3789.72
-        ],
-        [
-          "2026-12-10T01:15:00Z",
-          3790.86
-        ],
         [
           "2026-12-10T01:30:00Z",
           3757.89
@@ -16595,22 +16531,94 @@
         ],
         [
           "2026-12-16T19:45:00Z",
-          3646.9
+          3646.91
+        ],
+        [
+          "2026-12-16T20:00:00Z",
+          3644.46
+        ],
+        [
+          "2026-12-16T20:15:00Z",
+          3651.4
+        ],
+        [
+          "2026-12-16T20:30:00Z",
+          3648.63
+        ],
+        [
+          "2026-12-16T20:45:00Z",
+          3658.69
+        ],
+        [
+          "2026-12-16T21:00:00Z",
+          3655.88
+        ],
+        [
+          "2026-12-16T21:15:00Z",
+          3659.94
+        ],
+        [
+          "2026-12-16T21:30:00Z",
+          3659.8
+        ],
+        [
+          "2026-12-16T21:45:00Z",
+          3658.16
+        ],
+        [
+          "2026-12-16T23:00:00Z",
+          3665.18
+        ],
+        [
+          "2026-12-16T23:15:00Z",
+          3671.23
+        ],
+        [
+          "2026-12-16T23:30:00Z",
+          3664.7
+        ],
+        [
+          "2026-12-16T23:45:00Z",
+          3660.38
+        ],
+        [
+          "2026-12-17T00:00:00Z",
+          3662.84
+        ],
+        [
+          "2026-12-17T00:15:00Z",
+          3660.44
+        ],
+        [
+          "2026-12-17T00:30:00Z",
+          3663.19
+        ],
+        [
+          "2026-12-17T00:45:00Z",
+          3656.43
+        ],
+        [
+          "2026-12-17T01:00:00Z",
+          3670.71
+        ],
+        [
+          "2026-12-17T01:15:00Z",
+          3659.94
         ]
       ],
       "id": "SPOT_XAUUSD",
       "instrument": "XAU/USD spot",
       "label": "黄金现货 XAU/USD",
-      "observed_at": "2026-12-16T19:45:00Z",
-      "previous": 3668.41,
-      "previous_date": "2026-12-16T19:30:00Z",
+      "observed_at": "2026-12-17T01:15:00Z",
+      "previous": 3646.9,
+      "previous_date": "2026-12-17T01:00:00Z",
       "quote_basis": "Gate TradFi CFD 15分钟参考价（非可成交现货报价）",
       "source": "Gate CFD public API",
       "source_url": "https://api.gateio.ws/api/v4/tradfi/symbols/XAUUSD/klines?kline_type=15m&limit=97",
       "stale": false,
       "tradable": false,
       "unit": "USD/金衡盎司",
-      "value": 3646.9,
+      "value": 3659.94,
       "venue": "Gate TradFi CFD"
     },
     "T10YIE": {
@@ -18880,5 +18888,5 @@
       "value": 23489.1
     }
   },
-  "snapshot_id": "e68131fbacf9a517"
+  "snapshot_id": "692d2c3800d43c66"
 }
