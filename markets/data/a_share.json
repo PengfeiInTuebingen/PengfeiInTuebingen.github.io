@@ -1,8 +1,8 @@
 {
-  "checked_at": "2026-12-17T01:20:33Z",
+  "checked_at": "2026-12-17T07:42:58Z",
   "conclusions": [
     {
-      "body": "铜当前记录值为 -12.0 亿（5日/市值 -0.17%），但历史未完整返回，连续性保持 UNKNOWN。工业金属若同向，才构成趋势级而非一日异动。",
+      "body": "铜当前记录值为 -11.2 亿（5日/市值 -0.16%），但历史未完整返回，连续性保持 UNKNOWN。工业金属若同向，才构成趋势级而非一日异动。",
       "title": "资源流入连续性",
       "tone": "neutral"
     },
@@ -20,20 +20,15 @@
   "data_status": "PARTIAL",
   "data_type": "a_share_snapshot",
   "errors": [
-    "sector page 2: Eastmoney request failed: clist/get: Command '['curl', '--http1.1', '--fail', '--silent', '--show-error', '-L', '-A', 'M",
-    "sector page 3: Eastmoney request failed: clist/get: Command '['curl', '--http1.1', '--fail', '--silent', '--show-error', '-L', '-A', 'M",
-    "sector page 4: Eastmoney request failed: clist/get: Command '['curl', '--http1.1', '--fail', '--silent', '--show-error', '-L', '-A', 'M",
     "sector page 5: Eastmoney request failed: clist/get: Command '['curl', '--http1.1', '--fail', '--silent', '--show-error', '-L', '-A', 'M",
-    "工业金属: sector not found",
     "证券: sector not found",
-    "印制电路板: sector not found",
     "酿酒: sector not found",
     "电力设备: sector not found",
-    "通信设备: sector not found",
     "半导体材料: sector not found",
     "半导体: sector not found",
     "银行: sector not found",
     "有色金属/贵金属: sector not found",
+    "科创50 flow: Eastmoney request failed: stock/fflow/daykline/get: Command '['curl', '--http1.1', '--fail', '--silent', '--show-error',",
     "深证成指 flow: Eastmoney request failed: stock/fflow/daykline/get: Command '['curl', '--http1.1', '--fail', '--silent', '--show-error',",
     "创业板指 flow: Eastmoney request failed: stock/fflow/daykline/get: Command '['curl', '--http1.1', '--fail', '--silent', '--show-error',"
   ],
@@ -47,53 +42,53 @@
     "风险政策与人工确认"
   ],
   "freshness": {
-    "cached_sector_count": 10,
-    "current_sector_count": 1,
-    "error_count": 16,
-    "history_live_count": 1
+    "cached_sector_count": 7,
+    "current_sector_count": 4,
+    "error_count": 11,
+    "history_live_count": 4
   },
   "index_flows": [
     {
-      "change_pct": 0.0,
+      "change_pct": -0.17,
       "code": "000001",
-      "main_net_flow_billion_cny": -69.895,
+      "main_net_flow_billion_cny": -54.165,
       "name": "上证指数",
-      "price": 3622.11,
+      "price": 3616.04,
       "secid": "1.000001",
-      "turnover_billion_cny": 0.0
+      "turnover_billion_cny": 6242.709
     },
     {
-      "change_pct": 0.0,
+      "change_pct": -0.27,
       "code": "000688",
-      "main_net_flow_billion_cny": -8.957,
+      "main_net_flow_billion_cny": null,
       "name": "科创50",
-      "price": 1343.79,
+      "price": 1340.12,
       "secid": "1.000688",
-      "turnover_billion_cny": 0.0
+      "turnover_billion_cny": 839.271
     },
     {
-      "change_pct": 0.0,
+      "change_pct": 0.07,
       "code": "399001",
       "main_net_flow_billion_cny": null,
       "name": "深证成指",
-      "price": 10806.19,
+      "price": 10813.23,
       "secid": "0.399001",
-      "turnover_billion_cny": 0.0
+      "turnover_billion_cny": 7271.465
     },
     {
-      "change_pct": 0.0,
+      "change_pct": 0.31,
       "code": "399006",
       "main_net_flow_billion_cny": null,
       "name": "创业板指",
-      "price": 2359.21,
+      "price": 2366.47,
       "secid": "0.399006",
-      "turnover_billion_cny": 0.0
+      "turnover_billion_cny": 3432.705
     }
   ],
   "market": {
     "main_net_flow_billion_cny": null,
     "structure_label": "指数主力流向偏弱或部分缺失",
-    "turnover_trillion_cny": 1.402
+    "turnover_trillion_cny": 1.351
   },
   "next_data_needed": [
     "A股个股日内 OHLCV",
@@ -113,17 +108,11 @@
   "sectors": [
     {
       "code": "BK1615",
-      "continuity": "RED",
-      "five_day_billion_cny": -11.973,
-      "five_day_to_cap_pct": -0.17,
+      "continuity": "ONE_DAY_SPIKE",
+      "five_day_billion_cny": -11.194,
+      "five_day_to_cap_pct": -0.157,
       "flow_data_status": "LIVE",
       "history": [
-        {
-          "change_pct": 1.48,
-          "close": 2801.6,
-          "date": "2026-12-10",
-          "main_net_flow_billion_cny": 1.011
-        },
         {
           "change_pct": -0.93,
           "close": 2775.49,
@@ -147,33 +136,27 @@
           "close": 2774.3,
           "date": "2026-12-16",
           "main_net_flow_billion_cny": -2.481
+        },
+        {
+          "change_pct": 0.88,
+          "close": 2798.74,
+          "date": "2026-12-17",
+          "main_net_flow_billion_cny": 1.79
         }
       ],
-      "label": "连续流出",
-      "market_cap_trillion_cny": 0.706,
+      "label": "单日流入，5日未确认",
+      "market_cap_trillion_cny": 0.713,
       "name": "铜",
-      "today_billion_cny": -2.481,
-      "today_to_cap_pct": -0.035
+      "today_billion_cny": 1.79,
+      "today_to_cap_pct": 0.025
     },
     {
       "code": "BK1287",
-      "continuity": "UNKNOWN",
-      "five_day_billion_cny": -21.99,
-      "five_day_to_cap_pct": -0.101,
-      "flow_data_status": "CACHED",
+      "continuity": "ONE_DAY_SPIKE",
+      "five_day_billion_cny": -21.732,
+      "five_day_to_cap_pct": -0.143,
+      "flow_data_status": "LIVE",
       "history": [
-        {
-          "change_pct": -1.4,
-          "close": 2493.5,
-          "date": "2026-12-09",
-          "main_net_flow_billion_cny": -1.794
-        },
-        {
-          "change_pct": 1.16,
-          "close": 2522.46,
-          "date": "2026-12-10",
-          "main_net_flow_billion_cny": -2.234
-        },
         {
           "change_pct": -0.64,
           "close": 2506.26,
@@ -191,13 +174,25 @@
           "close": 2535.65,
           "date": "2026-12-15",
           "main_net_flow_billion_cny": -6.651
+        },
+        {
+          "change_pct": -0.63,
+          "close": 2519.78,
+          "date": "2026-12-16",
+          "main_net_flow_billion_cny": -3.98
+        },
+        {
+          "change_pct": 0.15,
+          "close": 2523.46,
+          "date": "2026-12-17",
+          "main_net_flow_billion_cny": 0.21
         }
       ],
-      "label": "5日历史未完整返回，连续性不判定",
-      "market_cap_trillion_cny": 2.177,
+      "label": "单日流入，5日未确认",
+      "market_cap_trillion_cny": 1.523,
       "name": "工业金属",
-      "today_billion_cny": -6.651,
-      "today_to_cap_pct": -0.031
+      "today_billion_cny": 0.21,
+      "today_to_cap_pct": 0.001
     },
     {
       "code": null,
@@ -214,17 +209,11 @@
     },
     {
       "code": "BK1340",
-      "continuity": "UNKNOWN",
-      "five_day_billion_cny": 10.351,
-      "five_day_to_cap_pct": 0.061,
-      "flow_data_status": "CACHED",
+      "continuity": "CONTINUOUS_GREEN",
+      "five_day_billion_cny": 27.91,
+      "five_day_to_cap_pct": 0.162,
+      "flow_data_status": "LIVE",
       "history": [
-        {
-          "change_pct": 1.24,
-          "close": 9923.44,
-          "date": "2026-12-10",
-          "main_net_flow_billion_cny": 8.06
-        },
         {
           "change_pct": -1.4,
           "close": 9784.91,
@@ -248,13 +237,19 @@
           "close": 10014.74,
           "date": "2026-12-16",
           "main_net_flow_billion_cny": 22.694
+        },
+        {
+          "change_pct": 1.21,
+          "close": 10135.66,
+          "date": "2026-12-17",
+          "main_net_flow_billion_cny": 25.619
         }
       ],
-      "label": "5日历史未完整返回，连续性不判定",
-      "market_cap_trillion_cny": 1.689,
+      "label": "连续流入",
+      "market_cap_trillion_cny": 1.723,
       "name": "印制电路板",
-      "today_billion_cny": 22.694,
-      "today_to_cap_pct": 0.134
+      "today_billion_cny": 25.619,
+      "today_to_cap_pct": 0.149
     },
     {
       "code": null,
@@ -315,17 +310,11 @@
     },
     {
       "code": "BK0448",
-      "continuity": "UNKNOWN",
-      "five_day_billion_cny": 108.913,
-      "five_day_to_cap_pct": 0.408,
-      "flow_data_status": "CACHED",
+      "continuity": "CONTINUOUS_GREEN",
+      "five_day_billion_cny": 123.371,
+      "five_day_to_cap_pct": 0.455,
+      "flow_data_status": "LIVE",
       "history": [
-        {
-          "change_pct": 1.38,
-          "close": 18678.92,
-          "date": "2026-12-10",
-          "main_net_flow_billion_cny": 21.113
-        },
         {
           "change_pct": -1.97,
           "close": 18311.82,
@@ -349,13 +338,19 @@
           "close": 18512.04,
           "date": "2026-12-16",
           "main_net_flow_billion_cny": 60.197
+        },
+        {
+          "change_pct": 1.81,
+          "close": 18846.75,
+          "date": "2026-12-17",
+          "main_net_flow_billion_cny": 35.571
         }
       ],
-      "label": "5日历史未完整返回，连续性不判定",
-      "market_cap_trillion_cny": 2.671,
+      "label": "连续流入",
+      "market_cap_trillion_cny": 2.71,
       "name": "通信设备",
-      "today_billion_cny": 60.197,
-      "today_to_cap_pct": 0.225
+      "today_billion_cny": 35.571,
+      "today_to_cap_pct": 0.131
     },
     {
       "code": "BK1325",
@@ -505,7 +500,7 @@
   ],
   "snapshot_date": "2026-12-17",
   "source": "东方财富公开行情与资金流接口",
-  "source_note": "自动抓取指数行情、成交额与行业资金流；板块当前行情 1/11，完整5日历史 1/11。主力净额为数据商依据成交方向推断的主动买卖差额，算法版本与大小单分档未公开。",
+  "source_note": "自动抓取指数行情、成交额与行业资金流；板块当前行情 4/11，完整5日历史 4/11。主力净额为数据商依据成交方向推断的主动买卖差额，算法版本与大小单分档未公开。",
   "source_url": "https://data.eastmoney.com/zjlx/",
   "timezone": "Asia/Shanghai",
   "update_interval_minutes": 15,
