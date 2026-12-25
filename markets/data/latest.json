@@ -1,6 +1,6 @@
 {
   "a_share": {
-    "checked_at": "2026-12-25T01:09:10Z",
+    "checked_at": "2026-12-25T07:41:02Z",
     "conclusions": [
       {
         "body": "铜当前记录值为 +1.3 亿（5日/市值 0.02%），但历史未完整返回，连续性保持 UNKNOWN。工业金属若同向，才构成趋势级而非一日异动。",
@@ -21,7 +21,10 @@
     "data_status": "PARTIAL",
     "data_type": "a_share_snapshot",
     "errors": [
-      "sector quotes: Eastmoney request failed: clist/get: Command '['curl', '--http1.1', '--fail', '--silent', '--show-error', '-L', '-A', 'M",
+      "sector page 2: Eastmoney request failed: clist/get: Command '['curl', '--http1.1', '--fail', '--silent', '--show-error', '-L', '-A', 'M",
+      "sector page 3: Eastmoney request failed: clist/get: Command '['curl', '--http1.1', '--fail', '--silent', '--show-error', '-L', '-A', 'M",
+      "sector page 4: Eastmoney request failed: clist/get: Command '['curl', '--http1.1', '--fail', '--silent', '--show-error', '-L', '-A', 'M",
+      "sector page 5: Eastmoney request failed: clist/get: Command '['curl', '--http1.1', '--fail', '--silent', '--show-error', '-L', '-A', 'M",
       "铜: sector not found",
       "工业金属: sector not found",
       "证券: sector not found",
@@ -33,9 +36,6 @@
       "半导体: sector not found",
       "银行: sector not found",
       "有色金属/贵金属: sector not found",
-      "index quotes: Eastmoney request failed: ulist.np/get: Command '['curl', '--http1.1', '--fail', '--silent', '--show-error', '-L', '-A',",
-      "上证指数 flow: Eastmoney request failed: stock/fflow/daykline/get: Command '['curl', '--http1.1', '--fail', '--silent', '--show-error',",
-      "科创50 flow: Eastmoney request failed: stock/fflow/daykline/get: Command '['curl', '--http1.1', '--fail', '--silent', '--show-error',",
       "深证成指 flow: Eastmoney request failed: stock/fflow/daykline/get: Command '['curl', '--http1.1', '--fail', '--silent', '--show-error',",
       "创业板指 flow: Eastmoney request failed: stock/fflow/daykline/get: Command '['curl', '--http1.1', '--fail', '--silent', '--show-error',"
     ],
@@ -56,46 +56,46 @@
     },
     "index_flows": [
       {
-        "change_pct": 0.14,
+        "change_pct": -0.72,
         "code": "000001",
-        "main_net_flow_billion_cny": null,
+        "main_net_flow_billion_cny": -181.367,
         "name": "上证指数",
-        "price": 3583.72,
+        "price": 3557.74,
         "secid": "1.000001",
-        "turnover_billion_cny": 5403.692
+        "turnover_billion_cny": 5563.863
       },
       {
-        "change_pct": 1.35,
+        "change_pct": -2.25,
         "code": "000688",
-        "main_net_flow_billion_cny": null,
+        "main_net_flow_billion_cny": -17.38,
         "name": "科创50",
-        "price": 1263.06,
+        "price": 1234.62,
         "secid": "1.000688",
-        "turnover_billion_cny": 730.703
+        "turnover_billion_cny": 726.653
       },
       {
-        "change_pct": 0.39,
+        "change_pct": -1.6,
         "code": "399001",
         "main_net_flow_billion_cny": null,
         "name": "深证成指",
-        "price": 10478.06,
+        "price": 10310.05,
         "secid": "0.399001",
-        "turnover_billion_cny": 6579.011
+        "turnover_billion_cny": 6701.109
       },
       {
-        "change_pct": 0.48,
+        "change_pct": -2.18,
         "code": "399006",
         "main_net_flow_billion_cny": null,
         "name": "创业板指",
-        "price": 2238.04,
+        "price": 2189.33,
         "secid": "0.399006",
-        "turnover_billion_cny": 3001.217
+        "turnover_billion_cny": 3073.852
       }
     ],
     "market": {
       "main_net_flow_billion_cny": null,
       "structure_label": "指数主力流向偏弱或部分缺失",
-      "turnover_trillion_cny": 1.198
+      "turnover_trillion_cny": 1.226
     },
     "next_data_needed": [
       "A股个股日内 OHLCV",
@@ -560,22 +560,9 @@
     ]
   },
   "calendar": {
-    "checked_at": "2026-12-25T01:09:10Z",
+    "checked_at": "2026-12-25T07:41:02Z",
     "coverage_note": "美联储、BEA、ECB 官方日程优先；公开周历补足 CPI、非农、日本与中国事件。",
     "events": [
-      {
-        "country": "JPY",
-        "forecast": "3.2%",
-        "id": "73b3fb2969f9",
-        "impact": "Medium",
-        "official": false,
-        "original_title": "Tokyo Core CPI y/y",
-        "previous": "2.9%",
-        "source": "Forex Factory public calendar feed",
-        "source_url": "https://www.forexfactory.com/calendar",
-        "timestamp": "2026-12-24T23:30:00Z",
-        "title": "日本东京核心 CPI"
-      },
       {
         "country": "EUR",
         "forecast": "",
@@ -630,21 +617,21 @@
       }
     ],
     "next_event": {
-      "country": "JPY",
-      "forecast": "3.2%",
-      "id": "73b3fb2969f9",
-      "impact": "Medium",
-      "official": false,
-      "original_title": "Tokyo Core CPI y/y",
-      "previous": "2.9%",
-      "source": "Forex Factory public calendar feed",
-      "source_url": "https://www.forexfactory.com/calendar",
-      "timestamp": "2026-12-24T23:30:00Z",
-      "title": "日本东京核心 CPI"
+      "country": "EUR",
+      "forecast": "",
+      "id": "d04b9f463bdd",
+      "impact": "High",
+      "official": true,
+      "original_title": "ECB monetary-policy decision",
+      "previous": "",
+      "source": "European Central Bank",
+      "source_url": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html",
+      "timestamp": "2027-02-04T13:15:00Z",
+      "title": "欧元区 · ECB monetary-policy decision"
     },
     "source_statuses": [
       {
-        "events": 1,
+        "events": 0,
         "source": "Broad weekly feed",
         "status": "ok"
       },
@@ -5065,7 +5052,7 @@
           },
           {
             "direction": "支持",
-            "fact": "纳斯达克较前值 +1.14%",
+            "fact": "纳斯达克较前值 +0.63%",
             "name": "纳斯达克风险偏好",
             "raw": 1.0,
             "weight": 0.14
@@ -5138,9 +5125,9 @@
     "headline": "黄金中性等待；白银温和支持；日元明显压制。",
     "method": "transparent-rules-v1",
     "method_note": "仅使用已标注时点的价格、FRED/ECB 宏观数据、Brent/WTI 与 CFTC 持仓；CME 库存作为官方背景展示，价格/K线/成交量图由 TradingView 负责；自动规则只使用标注日期的可审计数值源，不把嵌入图当作未经授权的数值接口；缺失因子不参与加权，不用 AI 补写。",
-    "next_event_text": "下一事件：12-25 00:30 日本东京核心 CPI",
+    "next_event_text": "下一事件：02-04 14:15 欧元区 · ECB monetary-policy decision",
     "risk_note": "若实际利率、美元与价格动量发生同步反转，当前结论应立即降级；事件公布前后需防范跳空和点差扩大。",
-    "summary": "黄金中性等待；白银温和支持；日元明显压制。下一事件：12-25 00:30 日本东京核心 CPI。这是指标规则的条件判断，不是收益保证或自动交易指令。"
+    "summary": "黄金中性等待；白银温和支持；日元明显压制。下一事件：02-04 14:15 欧元区 · ECB monetary-policy decision。这是指标规则的条件判断，不是收益保证或自动交易指令。"
   },
   "derived": {
     "BRENT_DAILY": {
@@ -5179,11 +5166,11 @@
       "value": 5.869
     },
     "NASDAQ_DAILY": {
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "label": "纳斯达克日变动",
       "source": "FRED",
       "unit": "%",
-      "value": 1.1435
+      "value": 0.632
     },
     "PAYROLL_CHANGE": {
       "date": "2026-11-01",
@@ -5265,7 +5252,7 @@
   },
   "flow_positioning": {
     "cme_inventory": {
-      "checked_at": "2026-12-25T01:08:59Z",
+      "checked_at": "2026-12-25T07:40:50Z",
       "definition_note": "Registered = 已签发仓单、可交割库存；Eligible = 符合规格但未签发仓单；Pledged = 已质押库存。",
       "fallback_note": "CME 当前自动报表下载受站点反爬策略限制；页面保留最近一次官方快照，并在下一个 6 小时周期重试。",
       "metals": {
@@ -6352,9 +6339,9 @@
       "source_url": "https://www.cmegroup.com/solutions/clearing/operations-and-deliveries/nymex-delivery-notices.html"
     },
     "scope_note": "价格、K线与成交量统一由 TradingView 图表展示；CFTC 持仓与 CME 库存作为官方背景数据，不再生成独立的加密货币持仓量、成交量或资金费率指标。",
-    "updated_at": "2026-12-25T01:08:59Z"
+    "updated_at": "2026-12-25T07:40:50Z"
   },
-  "generated_at": "2026-12-25T01:08:59Z",
+  "generated_at": "2026-12-25T07:40:50Z",
   "layers": {
     "L1": {
       "automated": true,
@@ -6386,7 +6373,7 @@
     "L4": {
       "automated": true,
       "metrics": {
-        "SPX / NDX": "0.82% / 1.14%",
+        "SPX / NDX": "0.82% / 0.63%",
         "USD/JPY": "161.95",
         "美债 10Y": "5.020%",
         "美债 30Y": "5.410%"
@@ -6408,16 +6395,31 @@
     }
   },
   "pipeline": {
-    "a_share_checked_at": "2026-12-25T01:09:10Z",
+    "a_share_checked_at": "2026-12-25T07:41:02Z",
     "ai_tokens_used": 0,
-    "cached_count": 2,
-    "calendar_checked_at": "2026-12-25T01:08:59Z",
-    "cftc_checked_at": "2026-12-24T15:30:29Z",
+    "cached_count": 1,
+    "calendar_checked_at": "2026-12-25T07:40:50Z",
+    "cftc_checked_at": "2026-12-25T07:40:50Z",
     "cross_asset_checked_at": "2026-12-24T15:30:29Z",
     "error_count": 17,
     "errors": [
       {
-        "error": "sector quotes: Eastmoney request failed: clist/get: Command '['curl', '--http1.1', '--fail', '--silent', '--show-error', '-L', '-A', 'M",
+        "error": "sector page 2: Eastmoney request failed: clist/get: Command '['curl', '--http1.1', '--fail', '--silent', '--show-error', '-L', '-A', 'M",
+        "series": "sector/index",
+        "source": "Eastmoney A-share"
+      },
+      {
+        "error": "sector page 3: Eastmoney request failed: clist/get: Command '['curl', '--http1.1', '--fail', '--silent', '--show-error', '-L', '-A', 'M",
+        "series": "sector/index",
+        "source": "Eastmoney A-share"
+      },
+      {
+        "error": "sector page 4: Eastmoney request failed: clist/get: Command '['curl', '--http1.1', '--fail', '--silent', '--show-error', '-L', '-A', 'M",
+        "series": "sector/index",
+        "source": "Eastmoney A-share"
+      },
+      {
+        "error": "sector page 5: Eastmoney request failed: clist/get: Command '['curl', '--http1.1', '--fail', '--silent', '--show-error', '-L', '-A', 'M",
         "series": "sector/index",
         "source": "Eastmoney A-share"
       },
@@ -6477,21 +6479,6 @@
         "source": "Eastmoney A-share"
       },
       {
-        "error": "index quotes: Eastmoney request failed: ulist.np/get: Command '['curl', '--http1.1', '--fail', '--silent', '--show-error', '-L', '-A',",
-        "series": "sector/index",
-        "source": "Eastmoney A-share"
-      },
-      {
-        "error": "上证指数 flow: Eastmoney request failed: stock/fflow/daykline/get: Command '['curl', '--http1.1', '--fail', '--silent', '--show-error',",
-        "series": "sector/index",
-        "source": "Eastmoney A-share"
-      },
-      {
-        "error": "科创50 flow: Eastmoney request failed: stock/fflow/daykline/get: Command '['curl', '--http1.1', '--fail', '--silent', '--show-error',",
-        "series": "sector/index",
-        "source": "Eastmoney A-share"
-      },
-      {
         "error": "深证成指 flow: Eastmoney request failed: stock/fflow/daykline/get: Command '['curl', '--http1.1', '--fail', '--silent', '--show-error',",
         "series": "sector/index",
         "source": "Eastmoney A-share"
@@ -6503,10 +6490,10 @@
       }
     ],
     "fallback_count": 1,
-    "inventory_checked_at": "2026-12-25T01:08:59Z",
-    "macro_checked_at": "2026-12-25T01:08:59Z",
+    "inventory_checked_at": "2026-12-25T07:40:50Z",
+    "macro_checked_at": "2026-12-25T07:40:50Z",
     "mode": "15-minute-zero-token",
-    "next_scheduled_at": "2026-12-25T01:15:00Z",
+    "next_scheduled_at": "2026-12-25T07:45:00Z",
     "run_interval_minutes": 15,
     "source_count": 37,
     "statuses": [
@@ -6581,7 +6568,7 @@
         "status": "ok"
       },
       {
-        "date": "2026-12-23",
+        "date": "2026-12-24",
         "source": "FRED NASDAQCOM",
         "status": "ok"
       },
@@ -6663,10 +6650,10 @@
       {
         "date": "2026-12-21",
         "source": "CFTC",
-        "status": "cached"
+        "status": "ok"
       },
       {
-        "date": "2026-12-25T01:09:10Z",
+        "date": "2026-12-25T07:41:02Z",
         "source": "Economic calendar",
         "status": "ok"
       },
@@ -6681,7 +6668,7 @@
         "status": "ok"
       },
       {
-        "date": "2026-12-25T01:09:10Z",
+        "date": "2026-12-25T07:41:02Z",
         "source": "A股指数/板块资金流",
         "status": "fallback"
       },
@@ -6697,7 +6684,7 @@
       }
     ],
     "success_count": 37,
-    "updated_count": 34
+    "updated_count": 35
   },
   "post_close_analysis": {
     "as_of": "2026-12-23",
@@ -11146,12 +11133,8 @@
     },
     "NASDAQCOM": {
       "category": "资产",
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "history": [
-        [
-          "2026-08-18",
-          26289.71
-        ],
         [
           "2026-08-19",
           26331.09
@@ -11507,16 +11490,20 @@
         [
           "2026-12-23",
           25028.96
+        ],
+        [
+          "2026-12-24",
+          25187.15
         ]
       ],
       "id": "NASDAQCOM",
       "label": "纳斯达克综合",
-      "previous": 24745.98,
-      "previous_date": "2026-12-22",
+      "previous": 25028.96,
+      "previous_date": "2026-12-23",
       "source": "FRED",
       "source_url": "https://fred.stlouisfed.org/series/NASDAQCOM",
       "unit": "指数",
-      "value": 25028.96
+      "value": 25187.15
     },
     "PAYEMS": {
       "category": "周期",
@@ -12876,110 +12863,6 @@
       "category": "贵金属",
       "date": "2026-12-24",
       "history": [
-        [
-          "2026-12-18T01:15:00Z",
-          43.264
-        ],
-        [
-          "2026-12-18T01:30:00Z",
-          43.288
-        ],
-        [
-          "2026-12-18T01:45:00Z",
-          43.203
-        ],
-        [
-          "2026-12-18T02:00:00Z",
-          43.047
-        ],
-        [
-          "2026-12-18T02:15:00Z",
-          43.007
-        ],
-        [
-          "2026-12-18T02:30:00Z",
-          42.741
-        ],
-        [
-          "2026-12-18T02:45:00Z",
-          42.776
-        ],
-        [
-          "2026-12-18T03:00:00Z",
-          42.794
-        ],
-        [
-          "2026-12-18T03:15:00Z",
-          42.751
-        ],
-        [
-          "2026-12-18T03:30:00Z",
-          42.763
-        ],
-        [
-          "2026-12-18T03:45:00Z",
-          42.75
-        ],
-        [
-          "2026-12-18T04:00:00Z",
-          42.744
-        ],
-        [
-          "2026-12-18T04:15:00Z",
-          42.727
-        ],
-        [
-          "2026-12-18T04:30:00Z",
-          42.728
-        ],
-        [
-          "2026-12-18T04:45:00Z",
-          42.705
-        ],
-        [
-          "2026-12-18T05:00:00Z",
-          42.719
-        ],
-        [
-          "2026-12-18T05:15:00Z",
-          42.669
-        ],
-        [
-          "2026-12-18T05:30:00Z",
-          42.688
-        ],
-        [
-          "2026-12-18T05:45:00Z",
-          42.676
-        ],
-        [
-          "2026-12-18T06:00:00Z",
-          42.74
-        ],
-        [
-          "2026-12-18T06:15:00Z",
-          42.719
-        ],
-        [
-          "2026-12-18T06:30:00Z",
-          42.712
-        ],
-        [
-          "2026-12-18T06:45:00Z",
-          42.733
-        ],
-        [
-          "2026-12-18T07:00:00Z",
-          42.729
-        ],
-        [
-          "2026-12-18T07:15:00Z",
-          42.715
-        ],
-        [
-          "2026-12-18T07:30:00Z",
-          42.644
-        ],
         [
           "2026-12-18T07:45:00Z",
           42.64
@@ -14592,110 +14475,6 @@
       "category": "贵金属",
       "date": "2026-12-24",
       "history": [
-        [
-          "2026-12-18T01:15:00Z",
-          3706.94
-        ],
-        [
-          "2026-12-18T01:30:00Z",
-          3709.19
-        ],
-        [
-          "2026-12-18T01:45:00Z",
-          3704.9
-        ],
-        [
-          "2026-12-18T02:00:00Z",
-          3697.8
-        ],
-        [
-          "2026-12-18T02:15:00Z",
-          3691.82
-        ],
-        [
-          "2026-12-18T02:30:00Z",
-          3683.57
-        ],
-        [
-          "2026-12-18T02:45:00Z",
-          3679.56
-        ],
-        [
-          "2026-12-18T03:00:00Z",
-          3678.3
-        ],
-        [
-          "2026-12-18T03:15:00Z",
-          3677.61
-        ],
-        [
-          "2026-12-18T03:30:00Z",
-          3678.01
-        ],
-        [
-          "2026-12-18T03:45:00Z",
-          3677.63
-        ],
-        [
-          "2026-12-18T04:00:00Z",
-          3676.13
-        ],
-        [
-          "2026-12-18T04:15:00Z",
-          3671.82
-        ],
-        [
-          "2026-12-18T04:30:00Z",
-          3673.07
-        ],
-        [
-          "2026-12-18T04:45:00Z",
-          3672.89
-        ],
-        [
-          "2026-12-18T05:00:00Z",
-          3675.65
-        ],
-        [
-          "2026-12-18T05:15:00Z",
-          3674.92
-        ],
-        [
-          "2026-12-18T05:30:00Z",
-          3675.05
-        ],
-        [
-          "2026-12-18T05:45:00Z",
-          3672.05
-        ],
-        [
-          "2026-12-18T06:00:00Z",
-          3675.1
-        ],
-        [
-          "2026-12-18T06:15:00Z",
-          3672.34
-        ],
-        [
-          "2026-12-18T06:30:00Z",
-          3673.95
-        ],
-        [
-          "2026-12-18T06:45:00Z",
-          3672.04
-        ],
-        [
-          "2026-12-18T07:00:00Z",
-          3671.25
-        ],
-        [
-          "2026-12-18T07:15:00Z",
-          3671.58
-        ],
-        [
-          "2026-12-18T07:30:00Z",
-          3667.81
-        ],
         [
           "2026-12-18T07:45:00Z",
           3669.26
@@ -18575,5 +18354,5 @@
       "value": 23645.0
     }
   },
-  "snapshot_id": "d2e4026ad7161008"
+  "snapshot_id": "4523a5a70765711d"
 }
