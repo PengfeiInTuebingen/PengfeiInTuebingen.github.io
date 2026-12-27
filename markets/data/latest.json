@@ -1,6 +1,6 @@
 {
   "a_share": {
-    "checked_at": "2026-12-27T08:27:34Z",
+    "checked_at": "2026-12-27T15:35:58Z",
     "conclusions": [
       {
         "body": "铜当前记录值为 +1.3 亿（5日/市值 0.02%），但历史未完整返回，连续性保持 UNKNOWN。工业金属若同向，才构成趋势级而非一日异动。",
@@ -21,7 +21,6 @@
     "data_status": "PARTIAL",
     "data_type": "a_share_snapshot",
     "errors": [
-      "sector page 2: Eastmoney request failed: clist/get: Command '['curl', '--http1.1', '--fail', '--silent', '--show-error', '-L', '-A', 'M",
       "sector page 3: Eastmoney request failed: clist/get: Command '['curl', '--http1.1', '--fail', '--silent', '--show-error', '-L', '-A', 'M",
       "sector page 4: Eastmoney request failed: clist/get: Command '['curl', '--http1.1', '--fail', '--silent', '--show-error', '-L', '-A', 'M",
       "sector page 5: Eastmoney request failed: clist/get: Command '['curl', '--http1.1', '--fail', '--silent', '--show-error', '-L', '-A', 'M",
@@ -35,7 +34,12 @@
       "半导体材料: sector not found",
       "半导体: sector not found",
       "银行: sector not found",
-      "有色金属/贵金属: sector not found"
+      "有色金属/贵金属: sector not found",
+      "index quotes: Eastmoney request failed: ulist.np/get: Command '['curl', '--http1.1', '--fail', '--silent', '--show-error', '-L', '-A',",
+      "上证指数 flow: Eastmoney request failed: stock/fflow/daykline/get: Command '['curl', '--http1.1', '--fail', '--silent', '--show-error',",
+      "科创50 flow: Eastmoney request failed: stock/fflow/daykline/get: Command '['curl', '--http1.1', '--fail', '--silent', '--show-error',",
+      "深证成指 flow: Eastmoney request failed: stock/fflow/daykline/get: Command '['curl', '--http1.1', '--fail', '--silent', '--show-error',",
+      "创业板指 flow: Eastmoney request failed: stock/fflow/daykline/get: Command '['curl', '--http1.1', '--fail', '--silent', '--show-error',"
     ],
     "evaluation_status": "PARTIAL",
     "framework": [
@@ -49,14 +53,14 @@
     "freshness": {
       "cached_sector_count": 11,
       "current_sector_count": 0,
-      "error_count": 15,
+      "error_count": 19,
       "history_live_count": 0
     },
     "index_flows": [
       {
         "change_pct": -0.72,
         "code": "000001",
-        "main_net_flow_billion_cny": -181.367,
+        "main_net_flow_billion_cny": null,
         "name": "上证指数",
         "price": 3557.74,
         "secid": "1.000001",
@@ -65,7 +69,7 @@
       {
         "change_pct": -2.25,
         "code": "000688",
-        "main_net_flow_billion_cny": -17.38,
+        "main_net_flow_billion_cny": null,
         "name": "科创50",
         "price": 1234.62,
         "secid": "1.000688",
@@ -74,7 +78,7 @@
       {
         "change_pct": -1.6,
         "code": "399001",
-        "main_net_flow_billion_cny": -291.173,
+        "main_net_flow_billion_cny": null,
         "name": "深证成指",
         "price": 10310.05,
         "secid": "0.399001",
@@ -83,7 +87,7 @@
       {
         "change_pct": -2.18,
         "code": "399006",
-        "main_net_flow_billion_cny": -146.865,
+        "main_net_flow_billion_cny": null,
         "name": "创业板指",
         "price": 2189.33,
         "secid": "0.399006",
@@ -91,7 +95,7 @@
       }
     ],
     "market": {
-      "main_net_flow_billion_cny": -636.785,
+      "main_net_flow_billion_cny": null,
       "structure_label": "指数主力流向偏弱或部分缺失",
       "turnover_trillion_cny": 1.226
     },
@@ -558,7 +562,7 @@
     ]
   },
   "calendar": {
-    "checked_at": "2026-12-27T08:27:34Z",
+    "checked_at": "2026-12-27T15:35:58Z",
     "coverage_note": "美联储、BEA、ECB 官方日程优先；公开周历补足 CPI、非农、日本与中国事件。",
     "events": [
       {
@@ -5241,7 +5245,7 @@
   },
   "flow_positioning": {
     "cme_inventory": {
-      "checked_at": "2026-12-27T08:27:24Z",
+      "checked_at": "2026-12-27T15:35:46Z",
       "definition_note": "Registered = 已签发仓单、可交割库存；Eligible = 符合规格但未签发仓单；Pledged = 已质押库存。",
       "fallback_note": "CME 当前自动报表下载受站点反爬策略限制；页面保留最近一次官方快照，并在下一个 6 小时周期重试。",
       "metals": {
@@ -6328,9 +6332,9 @@
       "source_url": "https://www.cmegroup.com/solutions/clearing/operations-and-deliveries/nymex-delivery-notices.html"
     },
     "scope_note": "价格、K线与成交量统一由 TradingView 图表展示；CFTC 持仓与 CME 库存作为官方背景数据，不再生成独立的加密货币持仓量、成交量或资金费率指标。",
-    "updated_at": "2026-12-27T08:27:24Z"
+    "updated_at": "2026-12-27T15:35:46Z"
   },
-  "generated_at": "2026-12-27T08:27:24Z",
+  "generated_at": "2026-12-27T15:35:46Z",
   "layers": {
     "L1": {
       "automated": true,
@@ -6384,19 +6388,14 @@
     }
   },
   "pipeline": {
-    "a_share_checked_at": "2026-12-27T08:27:34Z",
+    "a_share_checked_at": "2026-12-27T15:35:58Z",
     "ai_tokens_used": 0,
-    "cached_count": 2,
-    "calendar_checked_at": "2026-12-27T08:27:24Z",
-    "cftc_checked_at": "2026-12-27T01:50:30Z",
+    "cached_count": 1,
+    "calendar_checked_at": "2026-12-27T15:35:46Z",
+    "cftc_checked_at": "2026-12-27T15:35:46Z",
     "cross_asset_checked_at": "2026-12-26T22:27:42Z",
-    "error_count": 15,
+    "error_count": 19,
     "errors": [
-      {
-        "error": "sector page 2: Eastmoney request failed: clist/get: Command '['curl', '--http1.1', '--fail', '--silent', '--show-error', '-L', '-A', 'M",
-        "series": "sector/index",
-        "source": "Eastmoney A-share"
-      },
       {
         "error": "sector page 3: Eastmoney request failed: clist/get: Command '['curl', '--http1.1', '--fail', '--silent', '--show-error', '-L', '-A', 'M",
         "series": "sector/index",
@@ -6466,13 +6465,38 @@
         "error": "有色金属/贵金属: sector not found",
         "series": "sector/index",
         "source": "Eastmoney A-share"
+      },
+      {
+        "error": "index quotes: Eastmoney request failed: ulist.np/get: Command '['curl', '--http1.1', '--fail', '--silent', '--show-error', '-L', '-A',",
+        "series": "sector/index",
+        "source": "Eastmoney A-share"
+      },
+      {
+        "error": "上证指数 flow: Eastmoney request failed: stock/fflow/daykline/get: Command '['curl', '--http1.1', '--fail', '--silent', '--show-error',",
+        "series": "sector/index",
+        "source": "Eastmoney A-share"
+      },
+      {
+        "error": "科创50 flow: Eastmoney request failed: stock/fflow/daykline/get: Command '['curl', '--http1.1', '--fail', '--silent', '--show-error',",
+        "series": "sector/index",
+        "source": "Eastmoney A-share"
+      },
+      {
+        "error": "深证成指 flow: Eastmoney request failed: stock/fflow/daykline/get: Command '['curl', '--http1.1', '--fail', '--silent', '--show-error',",
+        "series": "sector/index",
+        "source": "Eastmoney A-share"
+      },
+      {
+        "error": "创业板指 flow: Eastmoney request failed: stock/fflow/daykline/get: Command '['curl', '--http1.1', '--fail', '--silent', '--show-error',",
+        "series": "sector/index",
+        "source": "Eastmoney A-share"
       }
     ],
     "fallback_count": 1,
-    "inventory_checked_at": "2026-12-27T08:27:24Z",
-    "macro_checked_at": "2026-12-27T08:27:24Z",
+    "inventory_checked_at": "2026-12-27T15:35:46Z",
+    "macro_checked_at": "2026-12-27T15:35:46Z",
     "mode": "15-minute-zero-token",
-    "next_scheduled_at": "2026-12-27T08:30:00Z",
+    "next_scheduled_at": "2026-12-27T15:45:00Z",
     "run_interval_minutes": 15,
     "source_count": 37,
     "statuses": [
@@ -6629,10 +6653,10 @@
       {
         "date": "2026-12-21",
         "source": "CFTC",
-        "status": "cached"
+        "status": "ok"
       },
       {
-        "date": "2026-12-27T08:27:34Z",
+        "date": "2026-12-27T15:35:58Z",
         "source": "Economic calendar",
         "status": "ok"
       },
@@ -6647,7 +6671,7 @@
         "status": "ok"
       },
       {
-        "date": "2026-12-27T08:27:34Z",
+        "date": "2026-12-27T15:35:58Z",
         "source": "A股指数/板块资金流",
         "status": "fallback"
       },
@@ -6663,7 +6687,7 @@
       }
     ],
     "success_count": 37,
-    "updated_count": 34
+    "updated_count": 35
   },
   "post_close_analysis": {
     "as_of": "2026-12-23",
