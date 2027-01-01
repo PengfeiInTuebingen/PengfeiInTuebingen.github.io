@@ -1,5 +1,5 @@
 {
-  "checked_at": "2027-01-01T00:39:09Z",
+  "checked_at": "2027-01-01T07:40:48Z",
   "conclusions": [
     {
       "body": "铜今日/市值 0.43%、5日/市值 0.33%，5日累计 +24.3 亿。工业金属若同向，才构成趋势级而非一日异动。",
@@ -20,14 +20,17 @@
   "data_status": "PARTIAL",
   "data_type": "a_share_snapshot",
   "errors": [
+    "sector page 2: Eastmoney request failed: clist/get: Command '['curl', '--http1.1', '--fail', '--silent', '--show-error', '-L', '-A', 'M",
     "sector page 3: Eastmoney request failed: clist/get: Command '['curl', '--http1.1', '--fail', '--silent', '--show-error', '-L', '-A', 'M",
     "sector page 4: Eastmoney request failed: clist/get: Command '['curl', '--http1.1', '--fail', '--silent', '--show-error', '-L', '-A', 'M",
     "sector page 5: Eastmoney request failed: clist/get: Command '['curl', '--http1.1', '--fail', '--silent', '--show-error', '-L', '-A', 'M",
     "证券: sector not found",
+    "印制电路板: sector not found",
     "酿酒: sector not found",
     "半导体材料: sector not found",
     "银行: sector not found",
     "有色金属/贵金属: sector not found",
+    "上证指数 flow: Eastmoney request failed: stock/fflow/daykline/get: Command '['curl', '--http1.1', '--fail', '--silent', '--show-error',",
     "科创50 flow: Eastmoney request failed: stock/fflow/daykline/get: Command '['curl', '--http1.1', '--fail', '--silent', '--show-error',",
     "深证成指 flow: Eastmoney request failed: stock/fflow/daykline/get: Command '['curl', '--http1.1', '--fail', '--silent', '--show-error',",
     "创业板指 flow: Eastmoney request failed: stock/fflow/daykline/get: Command '['curl', '--http1.1', '--fail', '--silent', '--show-error',"
@@ -42,16 +45,16 @@
     "风险政策与人工确认"
   ],
   "freshness": {
-    "cached_sector_count": 5,
-    "current_sector_count": 6,
-    "error_count": 11,
-    "history_live_count": 6
+    "cached_sector_count": 6,
+    "current_sector_count": 5,
+    "error_count": 14,
+    "history_live_count": 5
   },
   "index_flows": [
     {
       "change_pct": 0.76,
       "code": "000001",
-      "main_net_flow_billion_cny": 100.112,
+      "main_net_flow_billion_cny": null,
       "name": "上证指数",
       "price": 3610.97,
       "secid": "1.000001",
@@ -87,7 +90,7 @@
   ],
   "market": {
     "main_net_flow_billion_cny": null,
-    "structure_label": "指数主力流向净流入，结构仍需结合行业连续性",
+    "structure_label": "指数主力流向偏弱或部分缺失",
     "turnover_trillion_cny": 1.309
   },
   "next_data_needed": [
@@ -209,10 +212,10 @@
     },
     {
       "code": "BK1340",
-      "continuity": "ONE_DAY_SPIKE",
+      "continuity": "UNKNOWN",
       "five_day_billion_cny": -21.974,
       "five_day_to_cap_pct": -0.149,
-      "flow_data_status": "LIVE",
+      "flow_data_status": "CACHED",
       "history": [
         {
           "change_pct": -4.69,
@@ -245,7 +248,7 @@
           "main_net_flow_billion_cny": 1.216
         }
       ],
-      "label": "单日流入，5日未确认",
+      "label": "5日历史未完整返回，连续性不判定",
       "market_cap_trillion_cny": 1.471,
       "name": "印制电路板",
       "today_billion_cny": 1.216,
@@ -323,7 +326,7 @@
         },
         {
           "change_pct": 0.93,
-          "close": 16864.38,
+          "close": 16864.39,
           "date": "2026-12-28",
           "main_net_flow_billion_cny": 21.209
         },
@@ -500,7 +503,7 @@
   ],
   "snapshot_date": "2027-01-01",
   "source": "东方财富公开行情与资金流接口",
-  "source_note": "自动抓取指数行情、成交额与行业资金流；板块当前行情 6/11，完整5日历史 6/11。主力净额为数据商依据成交方向推断的主动买卖差额，算法版本与大小单分档未公开。",
+  "source_note": "自动抓取指数行情、成交额与行业资金流；板块当前行情 5/11，完整5日历史 5/11。主力净额为数据商依据成交方向推断的主动买卖差额，算法版本与大小单分档未公开。",
   "source_url": "https://data.eastmoney.com/zjlx/",
   "timezone": "Asia/Shanghai",
   "update_interval_minutes": 15,
