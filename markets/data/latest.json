@@ -1,11 +1,11 @@
 {
   "a_share": {
-    "checked_at": "2027-01-01T07:40:48Z",
+    "checked_at": "2027-01-01T16:06:49Z",
     "conclusions": [
       {
-        "body": "铜今日/市值 0.43%、5日/市值 0.33%，5日累计 +24.3 亿。工业金属若同向，才构成趋势级而非一日异动。",
+        "body": "铜当前记录值为 +24.3 亿（5日/市值 0.33%），但历史未完整返回，连续性保持 UNKNOWN。工业金属若同向，才构成趋势级而非一日异动。",
         "title": "资源流入连续性",
-        "tone": "positive"
+        "tone": "neutral"
       },
       {
         "body": "半导体记录值为 -72.9 亿，但5日历史未完整返回，撤退判断保持 UNKNOWN。资金流只修正结构可信度，不能替代个股价格与广度确认。",
@@ -21,14 +21,16 @@
     "data_status": "PARTIAL",
     "data_type": "a_share_snapshot",
     "errors": [
-      "sector page 2: Eastmoney request failed: clist/get: Command '['curl', '--http1.1', '--fail', '--silent', '--show-error', '-L', '-A', 'M",
-      "sector page 3: Eastmoney request failed: clist/get: Command '['curl', '--http1.1', '--fail', '--silent', '--show-error', '-L', '-A', 'M",
-      "sector page 4: Eastmoney request failed: clist/get: Command '['curl', '--http1.1', '--fail', '--silent', '--show-error', '-L', '-A', 'M",
-      "sector page 5: Eastmoney request failed: clist/get: Command '['curl', '--http1.1', '--fail', '--silent', '--show-error', '-L', '-A', 'M",
+      "sector quotes: Eastmoney request failed: clist/get: Command '['curl', '--http1.1', '--fail', '--silent', '--show-error', '-L', '-A', 'M",
+      "铜: sector not found",
+      "工业金属: sector not found",
       "证券: sector not found",
       "印制电路板: sector not found",
       "酿酒: sector not found",
+      "电力设备: sector not found",
+      "通信设备: sector not found",
       "半导体材料: sector not found",
+      "半导体: sector not found",
       "银行: sector not found",
       "有色金属/贵金属: sector not found",
       "上证指数 flow: Eastmoney request failed: stock/fflow/daykline/get: Command '['curl', '--http1.1', '--fail', '--silent', '--show-error',",
@@ -46,10 +48,10 @@
       "风险政策与人工确认"
     ],
     "freshness": {
-      "cached_sector_count": 6,
-      "current_sector_count": 5,
-      "error_count": 14,
-      "history_live_count": 5
+      "cached_sector_count": 11,
+      "current_sector_count": 0,
+      "error_count": 16,
+      "history_live_count": 0
     },
     "index_flows": [
       {
@@ -112,10 +114,10 @@
     "sectors": [
       {
         "code": "BK1615",
-        "continuity": "CONTINUOUS_GREEN",
+        "continuity": "UNKNOWN",
         "five_day_billion_cny": 24.329,
         "five_day_to_cap_pct": 0.327,
-        "flow_data_status": "LIVE",
+        "flow_data_status": "CACHED",
         "history": [
           {
             "change_pct": -2.16,
@@ -148,7 +150,7 @@
             "main_net_flow_billion_cny": 32.4
           }
         ],
-        "label": "连续流入",
+        "label": "5日历史未完整返回，连续性不判定",
         "market_cap_trillion_cny": 0.745,
         "name": "铜",
         "today_billion_cny": 32.4,
@@ -156,10 +158,10 @@
       },
       {
         "code": "BK1287",
-        "continuity": "CONTINUOUS_GREEN",
+        "continuity": "UNKNOWN",
         "five_day_billion_cny": 12.71,
         "five_day_to_cap_pct": 0.083,
-        "flow_data_status": "LIVE",
+        "flow_data_status": "CACHED",
         "history": [
           {
             "change_pct": -2.43,
@@ -192,7 +194,7 @@
             "main_net_flow_billion_cny": 32.597
           }
         ],
-        "label": "连续流入",
+        "label": "5日历史未完整返回，连续性不判定",
         "market_cap_trillion_cny": 1.539,
         "name": "工业金属",
         "today_billion_cny": 32.597,
@@ -270,10 +272,10 @@
       },
       {
         "code": "BK1200",
-        "continuity": "ONE_DAY_SPIKE",
+        "continuity": "UNKNOWN",
         "five_day_billion_cny": -0.606,
         "five_day_to_cap_pct": -0.001,
-        "flow_data_status": "LIVE",
+        "flow_data_status": "CACHED",
         "history": [
           {
             "change_pct": -2.76,
@@ -306,7 +308,7 @@
             "main_net_flow_billion_cny": 7.955
           }
         ],
-        "label": "单日流入，5日未确认",
+        "label": "5日历史未完整返回，连续性不判定",
         "market_cap_trillion_cny": 5.589,
         "name": "电力设备",
         "today_billion_cny": 7.955,
@@ -314,10 +316,10 @@
       },
       {
         "code": "BK0448",
-        "continuity": "ONE_DAY_SPIKE",
+        "continuity": "UNKNOWN",
         "five_day_billion_cny": -6.44,
         "five_day_to_cap_pct": -0.027,
-        "flow_data_status": "LIVE",
+        "flow_data_status": "CACHED",
         "history": [
           {
             "change_pct": -4.44,
@@ -350,7 +352,7 @@
             "main_net_flow_billion_cny": 2.165
           }
         ],
-        "label": "单日流入，5日未确认",
+        "label": "5日历史未完整返回，连续性不判定",
         "market_cap_trillion_cny": 2.383,
         "name": "通信设备",
         "today_billion_cny": 2.165,
@@ -402,10 +404,10 @@
       },
       {
         "code": "BK1036",
-        "continuity": "ONE_DAY_SPIKE",
+        "continuity": "UNKNOWN",
         "five_day_billion_cny": -72.918,
         "five_day_to_cap_pct": -0.069,
-        "flow_data_status": "LIVE",
+        "flow_data_status": "CACHED",
         "history": [
           {
             "change_pct": -4.63,
@@ -438,7 +440,7 @@
             "main_net_flow_billion_cny": 25.936
           }
         ],
-        "label": "单日流入，5日未确认",
+        "label": "5日历史未完整返回，连续性不判定",
         "market_cap_trillion_cny": 10.578,
         "name": "半导体",
         "today_billion_cny": 25.936,
@@ -502,9 +504,9 @@
         "today_to_cap_pct": null
       }
     ],
-    "snapshot_date": "2027-01-01",
+    "snapshot_date": "2027-01-02",
     "source": "东方财富公开行情与资金流接口",
-    "source_note": "自动抓取指数行情、成交额与行业资金流；板块当前行情 5/11，完整5日历史 5/11。主力净额为数据商依据成交方向推断的主动买卖差额，算法版本与大小单分档未公开。",
+    "source_note": "自动抓取指数行情、成交额与行业资金流；板块当前行情 0/11，完整5日历史 0/11。主力净额为数据商依据成交方向推断的主动买卖差额，算法版本与大小单分档未公开。",
     "source_url": "https://data.eastmoney.com/zjlx/",
     "timezone": "Asia/Shanghai",
     "update_interval_minutes": 15,
@@ -528,36 +530,36 @@
         "symbol": null
       },
       {
-        "actionability": "MANUAL_REVIEW",
+        "actionability": "NON_ACTIONABLE",
         "missing": "确切证券代码、个股确认/证伪位与目标仓位",
         "name": "紫金",
-        "reason": "所属工业金属板块状态为 PROVISIONAL_GREEN；板块支持不等于个股绿灯，仍需个股 OHLCV、广度和证伪位。",
+        "reason": "所属工业金属板块状态为 UNKNOWN；板块支持不等于个股绿灯，仍需个股 OHLCV、广度和证伪位。",
         "sector": "工业金属",
-        "status": "PROVISIONAL_GREEN",
+        "status": "UNKNOWN",
         "symbol": null
       },
       {
-        "actionability": "MANUAL_REVIEW",
+        "actionability": "NON_ACTIONABLE",
         "missing": "确切证券代码、个股确认/证伪位与目标仓位",
         "name": "兴业",
-        "reason": "所属工业金属板块状态为 PROVISIONAL_GREEN；板块支持不等于个股绿灯，仍需个股 OHLCV、广度和证伪位。",
+        "reason": "所属工业金属板块状态为 UNKNOWN；板块支持不等于个股绿灯，仍需个股 OHLCV、广度和证伪位。",
         "sector": "工业金属",
-        "status": "PROVISIONAL_GREEN",
+        "status": "UNKNOWN",
         "symbol": null
       },
       {
-        "actionability": "MANUAL_REVIEW",
+        "actionability": "NON_ACTIONABLE",
         "missing": "确切证券代码、个股确认/证伪位与目标仓位",
         "name": "中铝",
-        "reason": "所属工业金属板块状态为 PROVISIONAL_GREEN；板块支持不等于个股绿灯，仍需个股 OHLCV、广度和证伪位。",
+        "reason": "所属工业金属板块状态为 UNKNOWN；板块支持不等于个股绿灯，仍需个股 OHLCV、广度和证伪位。",
         "sector": "工业金属",
-        "status": "PROVISIONAL_GREEN",
+        "status": "UNKNOWN",
         "symbol": null
       }
     ]
   },
   "calendar": {
-    "checked_at": "2027-01-01T07:40:48Z",
+    "checked_at": "2027-01-01T16:06:48Z",
     "coverage_note": "美联储、BEA、ECB 官方日程优先；公开周历补足 CPI、非农、日本与中国事件。",
     "events": [
       {
@@ -5060,7 +5062,7 @@
   },
   "flow_positioning": {
     "cme_inventory": {
-      "checked_at": "2027-01-01T07:40:40Z",
+      "checked_at": "2027-01-01T16:06:37Z",
       "definition_note": "Registered = 已签发仓单、可交割库存；Eligible = 符合规格但未签发仓单；Pledged = 已质押库存。",
       "fallback_note": "CME 当前自动报表下载受站点反爬策略限制；页面保留最近一次官方快照，并在下一个 6 小时周期重试。",
       "metals": {
@@ -6195,9 +6197,9 @@
       "source_url": "https://www.cmegroup.com/solutions/clearing/operations-and-deliveries/nymex-delivery-notices.html"
     },
     "scope_note": "价格、K线与成交量统一由 TradingView 图表展示；CFTC 持仓与 CME 库存作为官方背景数据，不再生成独立的加密货币持仓量、成交量或资金费率指标。",
-    "updated_at": "2027-01-01T07:40:40Z"
+    "updated_at": "2027-01-01T16:06:37Z"
   },
-  "generated_at": "2027-01-01T07:40:40Z",
+  "generated_at": "2027-01-01T16:06:37Z",
   "layers": {
     "L1": {
       "automated": true,
@@ -6251,31 +6253,31 @@
     }
   },
   "pipeline": {
-    "a_share_checked_at": "2027-01-01T07:40:48Z",
+    "a_share_checked_at": "2027-01-01T16:06:49Z",
     "ai_tokens_used": 0,
     "cached_count": 1,
-    "calendar_checked_at": "2027-01-01T07:40:40Z",
-    "cftc_checked_at": "2027-01-01T00:39:05Z",
+    "calendar_checked_at": "2027-01-01T16:06:37Z",
+    "cftc_checked_at": "2027-01-01T16:06:37Z",
     "cross_asset_checked_at": "2027-01-01T07:40:40Z",
-    "error_count": 14,
+    "error_count": 17,
     "errors": [
       {
-        "error": "sector page 2: Eastmoney request failed: clist/get: Command '['curl', '--http1.1', '--fail', '--silent', '--show-error', '-L', '-A', 'M",
+        "error": "download failed: https://www.cftc.gov/files/dea/history/com_disagg_txt_2027.zip: HTTP Error 404: Not Found",
+        "series": "黄金/白银",
+        "source": "CFTC history"
+      },
+      {
+        "error": "sector quotes: Eastmoney request failed: clist/get: Command '['curl', '--http1.1', '--fail', '--silent', '--show-error', '-L', '-A', 'M",
         "series": "sector/index",
         "source": "Eastmoney A-share"
       },
       {
-        "error": "sector page 3: Eastmoney request failed: clist/get: Command '['curl', '--http1.1', '--fail', '--silent', '--show-error', '-L', '-A', 'M",
+        "error": "铜: sector not found",
         "series": "sector/index",
         "source": "Eastmoney A-share"
       },
       {
-        "error": "sector page 4: Eastmoney request failed: clist/get: Command '['curl', '--http1.1', '--fail', '--silent', '--show-error', '-L', '-A', 'M",
-        "series": "sector/index",
-        "source": "Eastmoney A-share"
-      },
-      {
-        "error": "sector page 5: Eastmoney request failed: clist/get: Command '['curl', '--http1.1', '--fail', '--silent', '--show-error', '-L', '-A', 'M",
+        "error": "工业金属: sector not found",
         "series": "sector/index",
         "source": "Eastmoney A-share"
       },
@@ -6295,7 +6297,22 @@
         "source": "Eastmoney A-share"
       },
       {
+        "error": "电力设备: sector not found",
+        "series": "sector/index",
+        "source": "Eastmoney A-share"
+      },
+      {
+        "error": "通信设备: sector not found",
+        "series": "sector/index",
+        "source": "Eastmoney A-share"
+      },
+      {
         "error": "半导体材料: sector not found",
+        "series": "sector/index",
+        "source": "Eastmoney A-share"
+      },
+      {
+        "error": "半导体: sector not found",
         "series": "sector/index",
         "source": "Eastmoney A-share"
       },
@@ -6331,10 +6348,10 @@
       }
     ],
     "fallback_count": 1,
-    "inventory_checked_at": "2027-01-01T07:40:40Z",
-    "macro_checked_at": "2027-01-01T07:40:40Z",
+    "inventory_checked_at": "2027-01-01T16:06:37Z",
+    "macro_checked_at": "2027-01-01T16:06:37Z",
     "mode": "15-minute-zero-token",
-    "next_scheduled_at": "2027-01-01T07:45:00Z",
+    "next_scheduled_at": "2027-01-01T16:15:00Z",
     "run_interval_minutes": 15,
     "source_count": 37,
     "statuses": [
@@ -6491,10 +6508,10 @@
       {
         "date": "2026-12-28",
         "source": "CFTC",
-        "status": "cached"
+        "status": "ok"
       },
       {
-        "date": "2027-01-01T07:40:48Z",
+        "date": "2027-01-01T16:06:48Z",
         "source": "Economic calendar",
         "status": "ok"
       },
@@ -6509,7 +6526,7 @@
         "status": "ok"
       },
       {
-        "date": "2027-01-01T07:40:48Z",
+        "date": "2027-01-01T16:06:49Z",
         "source": "A股指数/板块资金流",
         "status": "fallback"
       },
@@ -6521,7 +6538,7 @@
       {
         "date": "2026-12-31",
         "source": "Cross-asset correlation",
-        "status": "ok"
+        "status": "cached"
       }
     ],
     "success_count": 37,
